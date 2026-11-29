@@ -101,6 +101,8 @@ STL_ALLOWLIST = {
 FORBIDDEN_DIRS = {".venv", "venv", ".env", ".aws", ".agents", ".co" + "dex", ".cl" + "aude", "__pycache__", ".pytest_cache"}
 # Only these reviewed PNG paths and exact bytes are accepted.
 PNG_ALLOWLIST = {
+    'studies/physical_ai/comms_impair/demo/hero_3d.png': '35ee3a82b78c37af7221322450ca55acd241babfab7099365e1a6a88b30aa756',
+    'studies/physical_ai/dr_ablation/demo/hero_3d.png': 'e36bf1366a70895f5b994e0777c8940575c234fbb54022242d9ab47ca4363b7e',
     'models/wbr_cad/wbr_cad_hero.png': 'b4fe4654cfbc873171abed740a0168b29a1a6dee62598d16c409a59834fe331b',
     'studies/physical_ai/comms_impair/demo/age_cdf.png': '9dac3c4e52d9ad43fa6143114178f344098fa787dd0cfe86bd88a203e2c7d810',
     'studies/physical_ai/comms_impair/demo/metrics_by_condition.png': 'e06df60232bbcf7cdf8db5c6df62ea79e8a0e35af74a38befb88af5b1cd28a86',

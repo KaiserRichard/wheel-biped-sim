@@ -113,8 +113,8 @@ Everything here is simulation or design: no board has been built and no motor ha
 
 ## Physical AI: Communication impairments
 
-<table><tr><td align="center"><a href="studies/physical_ai/comms_impair/README.md"><img src="studies/physical_ai/comms_impair/demo/age_cdf.png" alt="Pilot command age distributions"></a><br>How simulated packet loss, jitter and retries change pilot command age.</td></tr></table>
+<table><tr><td align="center"><a href="studies/physical_ai/comms_impair/demo/outage_3d.mp4"><img src="studies/physical_ai/comms_impair/demo/hero_3d.png" alt="Pilot command age distributions"></a><br>How simulated packet loss, jitter and retries change pilot command age.</td></tr></table>
 
 ## Physical AI: Domain-randomization ablation
 
-<table><tr><td align="center"><a href="studies/physical_ai/dr_ablation/README.md"><img src="studies/physical_ai/dr_ablation/robustness_vs_stage.png" alt="Simulated controller robustness by perturbation stage"></a><br>How cumulative perturbations affect the unchanged simulated balance controller.</td></tr></table>
+<table><tr><td align="center"><a href="studies/physical_ai/dr_ablation/demo/nominal_vs_worst_3d.mp4"><img src="studies/physical_ai/dr_ablation/demo/hero_3d.png" alt="Simulated controller robustness by perturbation stage"></a><br>How cumulative perturbations affect the unchanged simulated balance controller.</td></tr></table>

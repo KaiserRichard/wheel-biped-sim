@@ -21,3 +21,5 @@ The parallelism options are examples [ASSUMED]. `MPLCONFIGDIR="$PWD/build/matplo
 **Limitation:** Synthetic plant, sensor, actuator and uncertainty models do not establish hardware robustness or failure probability.
 
 The [repository notice](../../../NOTICE.md) covers the reused model and firmware.
+
+3D CAD replay (kinematic replay of the logged states, not a CAD physics run): `demo/hero_3d.png`, `demo/nominal_vs_worst_3d.mp4`.

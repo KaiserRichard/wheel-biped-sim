@@ -20,3 +20,5 @@ The parallelism options are examples [ASSUMED]. To regenerate the gallery media 
 **Limitation:** This synthetic model does not validate a physical link, protocol, receiver, bandwidth, range, or stop behavior.
 
 The [repository notice](../../../NOTICE.md) covers the reused model and firmware.
+
+3D CAD replay (kinematic replay of the logged states, not a CAD physics run): `demo/hero_3d.png`, `demo/outage_3d.mp4`.
