@@ -84,9 +84,24 @@ FORBIDDEN_SUFFIXES = {
     ".npz", ".jpg", ".jpeg", ".webp", ".lic", ".step", ".stp", ".stl", ".obj", ".dae", ".slx",
     ".wrl", ".pdf", ".docx", ".bag", ".db3", ".pt", ".onnx", ".pem", ".pyc",
 }
+# Owner's own CAD meshes (29 Nov 2026): only these exact files may use a forbidden mesh suffix.
+STL_ALLOWLIST = {
+    'models/wbr_cad/meshes/chassis.stl': 'ad906d850dcdf802958d359aedb04d2d785fc96f61ec11e09662fd45ff02c4ba',
+    'models/wbr_cad/meshes/left_front_lower.stl': '9b25080419bdb6797b730b913de5493cde4107ba150b5b1b66bff5a4349f4de4',
+    'models/wbr_cad/meshes/left_front_upper.stl': '4f79460acca41b38f517f1b58bcabbc78f4f4b3c81c24446722d884e38c6b7e7',
+    'models/wbr_cad/meshes/left_rear_lower.stl': '369050c545d77c40dbcd901cf88ad4663cabb8b8627fca89c89a64e60227901f',
+    'models/wbr_cad/meshes/left_rear_upper.stl': '94bcb6da8e9ce04e9141019df49d334b9a603618e26c831e9de970c954524a96',
+    'models/wbr_cad/meshes/left_wheel.stl': '83c916dbdef10baaac444f737f0d3c65c24d89e5142e11cd63aa17c8b1cbbd34',
+    'models/wbr_cad/meshes/right_front_lower.stl': '0c829cf7b52add3945573a5ceb36eed37148c6d848651c396a34392892567a93',
+    'models/wbr_cad/meshes/right_front_upper.stl': 'bf2dea64a8610d32c71aad64a04495e52f007d4f2ce3bae58d0cf22f62c702a5',
+    'models/wbr_cad/meshes/right_rear_lower.stl': '3b4665dc05a6e137b756c9f8b0a3c9ef00fc4f58821a0390f08563c4c7d1f197',
+    'models/wbr_cad/meshes/right_rear_upper.stl': '6660be9a6b3ee7ce68c21896f46e6263275bbe6e3fc448e2a9bdca8fb43e9ebc',
+    'models/wbr_cad/meshes/right_wheel.stl': 'cb2cd2096c6c6202809ec09be391879e740e7f45dc41f05e58c291a1a73cbbf7',
+}
 FORBIDDEN_DIRS = {".venv", "venv", ".env", ".aws", ".agents", ".co" + "dex", ".cl" + "aude", "__pycache__", ".pytest_cache"}
 # Only these reviewed PNG paths and exact bytes are accepted.
 PNG_ALLOWLIST = {
+    'models/wbr_cad/wbr_cad_hero.png': 'b4fe4654cfbc873171abed740a0168b29a1a6dee62598d16c409a59834fe331b',
     'studies/physical_ai/comms_impair/demo/age_cdf.png': '9dac3c4e52d9ad43fa6143114178f344098fa787dd0cfe86bd88a203e2c7d810',
     'studies/physical_ai/comms_impair/demo/metrics_by_condition.png': 'e06df60232bbcf7cdf8db5c6df62ea79e8a0e35af74a38befb88af5b1cd28a86',
     'studies/physical_ai/dr_ablation/robustness_vs_stage.png': '7a95d1793d9b1f06f1724cf9713f1547be0e59b0f3f875ed776cb0cd6b74bb72',
@@ -348,12 +363,15 @@ def scan(root=None):
             if perception_limit and path.stat().st_size > perception_limit:
                 problems.append(f"oversize perception image: {rel}")
                 continue
-            if ((suffix in FORBIDDEN_SUFFIXES and not is_hardware_pdf and not perception_digest)
+            is_cad_mesh = suffix == ".stl" and STL_ALLOWLIST.get(rel) == hashlib.sha256(path.read_bytes()).hexdigest()
+            if ((suffix in FORBIDDEN_SUFFIXES and not is_hardware_pdf and not perception_digest and not is_cad_mesh)
                     or name.lower().startswith(("trial_", ".env", "id_"))
                     or name.lower() == ".git" or blocked_path.lower() in rel.lower()):
                 problems.append(f"prohibited file: {rel}")
             if any(n.lower() in rel.lower() for n in blocked_names) or IMU_MODELS.search(rel):
                 problems.append(f"prohibited source or sensor filename: {rel}")
+            if is_cad_mesh:
+                continue  # hash-pinned binary mesh: text scans would read random float bytes
             is_figure = suffix == ".png" and (rel in PNG_ALLOWLIST or perception_digest is not None)
             is_video = suffix in {".mp4", ".gif"} or is_figure or perception_digest is not None
             if suffix == ".png" and not is_figure:

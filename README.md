@@ -107,6 +107,10 @@ More commands (log tools, log import rehearsal, project layout) are in [docs/DET
 
 Everything here is simulation or design: no board has been built and no motor has been powered. Results and limits, including the failures: [docs/RESULTS.md](docs/RESULTS.md).
 
+## CAD model
+
+<table><tr><td align="center"><a href="models/wbr_cad/README.md"><img src="models/wbr_cad/wbr_cad_hero.png" alt="WBR CAD model in MuJoCo"></a><br>The robot's own CAD design as an articulated MuJoCo model: two closed five-bar legs, 11 meshes.</td></tr></table>
+
 ## Physical AI: Communication impairments
 
 <table><tr><td align="center"><a href="studies/physical_ai/comms_impair/README.md"><img src="studies/physical_ai/comms_impair/demo/age_cdf.png" alt="Pilot command age distributions"></a><br>How simulated packet loss, jitter and retries change pilot command age.</td></tr></table>
