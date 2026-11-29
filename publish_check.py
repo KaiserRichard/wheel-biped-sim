@@ -87,6 +87,9 @@ FORBIDDEN_SUFFIXES = {
 FORBIDDEN_DIRS = {".venv", "venv", ".env", ".aws", ".agents", ".co" + "dex", ".cl" + "aude", "__pycache__", ".pytest_cache"}
 # Only these reviewed PNG paths and exact bytes are accepted.
 PNG_ALLOWLIST = {
+    'studies/physical_ai/comms_impair/demo/age_cdf.png': '9dac3c4e52d9ad43fa6143114178f344098fa787dd0cfe86bd88a203e2c7d810',
+    'studies/physical_ai/comms_impair/demo/metrics_by_condition.png': 'e06df60232bbcf7cdf8db5c6df62ea79e8a0e35af74a38befb88af5b1cd28a86',
+    'studies/physical_ai/dr_ablation/robustness_vs_stage.png': '7a95d1793d9b1f06f1724cf9713f1547be0e59b0f3f875ed776cb0cd6b74bb72',
     'hardware/motor-power-board/motor_power_3d.png': '78ca05c1a80f05e9429b6497bca2bc988a6cb45aff40ecc27c79ec1ca2a4aa5b',
     'hardware/motor-power-board/motor_power_top.png': '703d5a0b8c8466b09cb09c9dd2a5899db1ef6d752c989a0bc2d96f2cf9113bc4',
     'hardware/motor-power-board/precharge_sensitivity.png': 'e5026ea33c4c051e06d53eb8990ed080f5dcb5978b5b3ca8be720bd5e0844b8a',
