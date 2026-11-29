@@ -106,3 +106,7 @@ More commands (log tools, log import rehearsal, project layout) are in [docs/DET
 ## Status
 
 Everything here is simulation or design: no board has been built and no motor has been powered. Results and limits, including the failures: [docs/RESULTS.md](docs/RESULTS.md).
+
+## Physical AI: Communication impairments
+
+<table><tr><td align="center"><a href="studies/physical_ai/comms_impair/README.md"><img src="studies/physical_ai/comms_impair/demo/age_cdf.png" alt="Pilot command age distributions"></a><br>How simulated packet loss, jitter and retries change pilot command age.</td></tr></table>
