@@ -1,4 +1,346 @@
-(kicad_sch (version 20250114) (generator "wbr_tools") (uuid "21389dd5-359e-5b5b-af43-935baaa24219") (paper "A2") (title_block (title "05 / Isolated auxiliary status input / healthy = HIGH") (date "2026-11-18") (rev "3.0") (company "WBR hardware learning lab") (comment 1 "6S auxiliary power only; design-only learning drawing")) (lib_symbols (symbol "WBR:4N25" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "4N25" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "4N25_0_1" (rectangle (start -10.16 10.16) (end 10.16 -10.16) (stroke (width .254) (type default)) (fill (type background)))) (symbol "4N25_1_1" (pin passive line (at -15.24 5.08 0) (length 5.08) (name "LED_A" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -15.24 0 0) (length 5.08) (name "LED_K" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))) (pin no_connect line (at -15.24 -5.08 0) (length 5.08) (name "NC" (effects (font (size 0.95 0.95)))) (number "3" (effects (font (size 0.8 0.8))))) (pin passive line (at 15.24 5.08 180) (length 5.08) (name "EMITTER" (effects (font (size 0.95 0.95)))) (number "4" (effects (font (size 0.8 0.8))))) (pin passive line (at 15.24 0 180) (length 5.08) (name "COLLECTOR" (effects (font (size 0.95 0.95)))) (number "5" (effects (font (size 0.8 0.8))))) (pin passive line (at 15.24 -5.08 180) (length 5.08) (name "BASE" (effects (font (size 0.95 0.95)))) (number "6" (effects (font (size 0.8 0.8))))))) (symbol "WBR:C" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "C" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "C_0_1" (polyline (pts (xy -0.8 -2.54) (xy -0.8 2.54)) (stroke (width .35) (type default)) (fill (type none))) (polyline (pts (xy 0.8 -2.54) (xy 0.8 2.54)) (stroke (width .35) (type default)) (fill (type none))) (polyline (pts (xy -2.54 0) (xy -0.8 0)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy 0.8 0) (xy 2.54 0)) (stroke (width .254) (type default)) (fill (type none)))) (symbol "C_1_1" (pin passive line (at -7.62 0 0) (length 5.08) (name "1" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 7.62 0 180) (length 5.08) (name "2" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))))) (symbol "WBR:Conn2" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "Conn2" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "Conn2_0_1" (rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width .254) (type default)) (fill (type background)))) (symbol "Conn2_1_1" (pin passive line (at -10.16 2.54 0) (length 5.08) (name "1" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -10.16 -2.54 0) (length 5.08) (name "2" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))))) (symbol "WBR:Diode" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "Diode" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "Diode_0_1" (polyline (pts (xy -2.54 0) (xy -1.27 0)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy -1.27 -1.8) (xy -1.27 1.8)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy 1.27 -1.8) (xy -1.27 0) (xy 1.27 1.8) (xy 1.27 -1.8)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy 1.27 0) (xy 2.54 0)) (stroke (width .254) (type default)) (fill (type none)))) (symbol "Diode_1_1" (pin passive line (at -7.62 0 0) (length 5.08) (name "K" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 7.62 0 180) (length 5.08) (name "A" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))))) (symbol "WBR:R" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "R" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "R_0_1" (rectangle (start -2.54 1.27) (end 2.54 -1.27) (stroke (width .254) (type default)) (fill (type none)))) (symbol "R_1_1" (pin passive line (at -7.62 0 0) (length 5.08) (name "1" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 7.62 0 180) (length 5.08) (name "2" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))))) (symbol "WBR:TP" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "TP" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "TP_0_1" (rectangle (start -2.54 5.08) (end 2.54 -5.08) (stroke (width .254) (type default)) (fill (type background)))) (symbol "TP_1_1" (pin passive line (at -7.62 0 0) (length 5.08) (name "TP" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8)))))))) (text "05 / Isolated auxiliary status input / healthy = HIGH" (at 15 15 0) (effects (font (size 2 2)) (justify left)) (uuid "94bc8220-75c8-5047-8382-f62364793882"))
+(kicad_sch (version 20250114) (generator "wbr_tools") (uuid "21389dd5-359e-5b5b-af43-935baaa24219") (paper "A2") (title_block (title "05 / Isolated auxiliary status input / healthy = HIGH") (date "2026-11-18") (rev "3.0") (company "WBR hardware learning lab") (comment 1 "6S auxiliary power only; design-only learning drawing")) (lib_symbols (symbol "Isolator:4N25"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -5.08 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4N25"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-6_W7.62mm"
+			(at -5.08 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/83725/4n25.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "DC Optocoupler Base Connected, Vce 30V, CTR 20%, Viso 2500V, DIP6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "NPN DC Optocoupler Base Connected"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "DIP*W7.62mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "4N25_0_1"
+			(rectangle
+				(start -5.08 3.81)
+				(end 5.08 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.175 -2.54) (xy -3.175 2.54) (xy -5.08 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -0.635) (xy -2.54 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 -0.635) (xy -3.81 0.635) (xy -2.54 0.635) (xy -3.175 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 0.508) (xy 0.635 0.508) (xy 0.254 0.381) (xy 0.254 0.635) (xy 0.635 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 -0.508) (xy 0.635 -0.508) (xy 0.254 -0.635) (xy 0.254 -0.381) (xy 0.635 -0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.667 -0.254) (xy 2.667 -2.286)
+				)
+				(stroke
+					(width 0.3556)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.667 -1.143) (xy 3.81 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.667 -1.397) (xy 3.81 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.683 -2.413) (xy 3.429 -1.905) (xy 3.175 -2.159) (xy 3.683 -2.413)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -2.54) (xy 5.08 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.54) (xy 1.905 2.54) (xy 1.905 -1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "4N25_1_1"
+			(pin passive line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at -5.08 0 0)
+				(length 2.54)
+				(hide yes)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "WBR:C" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "C" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "C_0_1" (polyline (pts (xy -0.8 -2.54) (xy -0.8 2.54)) (stroke (width .35) (type default)) (fill (type none))) (polyline (pts (xy 0.8 -2.54) (xy 0.8 2.54)) (stroke (width .35) (type default)) (fill (type none))) (polyline (pts (xy -2.54 0) (xy -0.8 0)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy 0.8 0) (xy 2.54 0)) (stroke (width .254) (type default)) (fill (type none)))) (symbol "C_1_1" (pin passive line (at -7.62 0 0) (length 5.08) (name "1" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 7.62 0 180) (length 5.08) (name "2" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))))) (symbol "WBR:Conn2" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "Conn2" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "Conn2_0_1" (rectangle (start -5.08 7.62) (end 5.08 -7.62) (stroke (width .254) (type default)) (fill (type background)))) (symbol "Conn2_1_1" (pin passive line (at -10.16 2.54 0) (length 5.08) (name "1" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -10.16 -2.54 0) (length 5.08) (name "2" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))))) (symbol "WBR:Diode" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "Diode" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "Diode_0_1" (polyline (pts (xy -2.54 0) (xy -1.27 0)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy -1.27 -1.8) (xy -1.27 1.8)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy 1.27 -1.8) (xy -1.27 0) (xy 1.27 1.8) (xy 1.27 -1.8)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy 1.27 0) (xy 2.54 0)) (stroke (width .254) (type default)) (fill (type none)))) (symbol "Diode_1_1" (pin passive line (at -7.62 0 0) (length 5.08) (name "K" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 7.62 0 180) (length 5.08) (name "A" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))))) (symbol "WBR:R" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "R" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "R_0_1" (rectangle (start -2.54 1.27) (end 2.54 -1.27) (stroke (width .254) (type default)) (fill (type none)))) (symbol "R_1_1" (pin passive line (at -7.62 0 0) (length 5.08) (name "1" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 7.62 0 180) (length 5.08) (name "2" (effects (font (size 0.95 0.95)))) (number "2" (effects (font (size 0.8 0.8))))))) (symbol "WBR:TP" (pin_names (offset .8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "TP" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "TP_0_1" (rectangle (start -2.54 5.08) (end 2.54 -5.08) (stroke (width .254) (type default)) (fill (type background)))) (symbol "TP_1_1" (pin passive line (at -7.62 0 0) (length 5.08) (name "TP" (effects (font (size 0.95 0.95)))) (number "1" (effects (font (size 0.8 0.8)))))))) (text "05 / Isolated auxiliary status input / healthy = HIGH" (at 15 15 0) (effects (font (size 2 2)) (justify left)) (uuid "94bc8220-75c8-5047-8382-f62364793882"))
 (text "FROM FILE: PD7 / CN11-45 = active-high healthy with pull-down. This board never interrupts motor power." (at 15 23 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "a454650b-acdc-5ea5-b30a-e1fc494bf629"))
 (text "STANDARD PRACTICE: J6 receives an EXTERNALLY POWERED isolated 12-24 V status loop through the e-stop NC auxiliary contact." (at 15 27 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "d45c172c-1c44-5d16-9f8d-521ec28fb607"))
 (text "J6 pin1 = switched loop+; pin2 = isolated loop return. A dry contact alone cannot drive the LED. Do not bond LOOP_RET to GND." (at 15 31 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "28c69da2-3d4c-5689-8b5a-568a5b74576a"))
@@ -9,18 +351,18 @@
 (hierarchical_label "GND" (shape bidirectional) (at 15.24 394.97 0) (effects (font (size 1 1)) (justify left)) (uuid "6f668657-9835-50c7-982d-18babc9b6e51"))
 (wire (pts (xy 15.24 394.97) (xy 27.94 394.97)) (stroke (width 0) (type default)) (uuid "3bf859dd-8fdc-5787-8883-ecc4d08909a0"))
 (label "GND" (at 27.94 394.97 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "355c4346-7254-548b-b518-55d4889da99e"))
-(symbol (lib_id "WBR:4N25") (at 72.39 95.25 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "eae0151e-61f1-5688-9c54-bf592bcad66e") (property "Reference" "U7" (at 72.39 80.09 0) (effects (font (size 1 1))))(property "Value" "4N25" (at 72.39 83.09 0) (effects (font (size 1 1))))(property "Footprint" "WBR_Footprints:DIP-6_W7.62mm" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "https://www.vishay.com/docs/83725/4n25.pdf" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "4N25" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes)))(property "Rating" "5kVrms optical isolation test; not a safety-rated stop" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes)))(property "Design_note" "" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "1db9f1b3-a848-5240-8715-40dff818196f")) (pin "2" (uuid "72503708-ccf4-5058-9463-b3e1b0d53738")) (pin "3" (uuid "76cafa8c-193d-5c47-b471-eddf133036ad")) (pin "4" (uuid "9c2a2268-2d55-5796-9bf1-25abf078f699")) (pin "5" (uuid "8759c498-5500-5731-96b2-b11a1dbe7c85")) (pin "6" (uuid "3726e6fb-9762-5068-b31f-ee23e1b793c9")) (instances (project "wbr_power" (path "/929165a7-8b3d-5939-81e8-1a64179e718a/9c55d451-1986-5bb6-b728-28a02ca11c17" (reference "U7") (unit 1)))))
-(wire (pts (xy 57.15 90.17) (xy 49.53 90.17)) (stroke (width 0) (type default)) (uuid "cebe84d1-a4f5-5b6c-9711-a85155b97ec3"))
-(label "OPTO_A" (at 49.53 90.17 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "8b2dba06-b674-5a41-b2de-1d18a57fd41c"))
-(wire (pts (xy 57.15 95.25) (xy 49.53 95.25)) (stroke (width 0) (type default)) (uuid "a4359763-de27-5d7b-97a8-08ad807baad1"))
-(label "LOOP_RET" (at 49.53 95.25 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "d78552f4-ce6d-502e-962e-343c05c93fec"))
-(no_connect (at 57.15 100.33) (uuid "7967f428-5696-5284-a137-ce8e384e0e40"))
-(wire (pts (xy 87.63 90.17) (xy 95.25 90.17)) (stroke (width 0) (type default)) (uuid "d071cbbe-5927-5989-b8e9-170cdb30a9c9"))
-(label "HEALTH_RAW" (at 95.25 90.17 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "481c1e13-68b1-5334-b1d4-2a655cd8e8fc"))
-(wire (pts (xy 87.63 95.25) (xy 95.25 95.25)) (stroke (width 0) (type default)) (uuid "44cfe7c9-964b-55d0-a607-ed3ecb57e7a5"))
-(label "SH_3V3" (at 95.25 95.25 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "40f3783a-6398-5473-bc50-f2c90df5b614"))
-(wire (pts (xy 87.63 100.33) (xy 95.25 100.33)) (stroke (width 0) (type default)) (uuid "cb7d503e-f424-5158-a77c-53fe68a622ef"))
-(label "OPTO_BASE" (at 95.25 100.33 0) (effects (font (size .95 .95)) (justify left bottom)) (uuid "f96dc5b9-7f61-5134-ad06-e3f3b4b5e476"))
+(symbol (lib_id "Isolator:4N25") (at 72.39 95.25 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "eae0151e-61f1-5688-9c54-bf592bcad66e") (property "Reference" "U7" (at 72.39 80.09 0) (effects (font (size 1 1))))(property "Value" "4N25" (at 72.39 83.09 0) (effects (font (size 1 1))))(property "Footprint" "WBR_Footprints:DIP-6_W7.62mm" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "https://www.vishay.com/docs/83725/4n25.pdf" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "4N25" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes)))(property "Rating" "5kVrms optical isolation test; not a safety-rated stop" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes)))(property "Design_note" "" (at 72.39 95.25 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "1db9f1b3-a848-5240-8715-40dff818196f")) (pin "2" (uuid "72503708-ccf4-5058-9463-b3e1b0d53738")) (pin "3" (uuid "76cafa8c-193d-5c47-b471-eddf133036ad")) (pin "4" (uuid "9c2a2268-2d55-5796-9bf1-25abf078f699")) (pin "5" (uuid "8759c498-5500-5731-96b2-b11a1dbe7c85")) (pin "6" (uuid "3726e6fb-9762-5068-b31f-ee23e1b793c9")) (instances (project "wbr_power" (path "/929165a7-8b3d-5939-81e8-1a64179e718a/9c55d451-1986-5bb6-b728-28a02ca11c17" (reference "U7") (unit 1)))))
+
+
+
+
+
+
+
+
+
+
+
 (symbol (lib_id "WBR:Conn2") (at 214.63 74.93 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9760df3a-485f-596c-a142-a7cb3b5d1234") (property "Reference" "J6" (at 214.63 62.31 0) (effects (font (size 1 1))))(property "Value" "ISOLATED STATUS 12-24V" (at 214.63 65.31 0) (effects (font (size 1 1))))(property "Footprint" "WBR_Footprints:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal" (at 214.63 74.93 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "" (at 214.63 74.93 0) (effects (font (size 1 1)) (hide yes)))(property "MPN" "ISOLATED STATUS 12-24V" (at 214.63 74.93 0) (effects (font (size 1 1)) (hide yes)))(property "Rating" "250 V connector; SELV loop only" (at 214.63 74.93 0) (effects (font (size 1 1)) (hide yes)))(property "Design_note" "" (at 214.63 74.93 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "675d123c-a6c5-5033-9214-38014ebcda44")) (pin "2" (uuid "8d0fb252-b211-5e95-8660-408bf1962cf4")) (instances (project "wbr_power" (path "/929165a7-8b3d-5939-81e8-1a64179e718a/9c55d451-1986-5bb6-b728-28a02ca11c17" (reference "J6") (unit 1)))))
 (wire (pts (xy 204.47 72.39) (xy 196.85 72.39)) (stroke (width 0) (type default)) (uuid "2c98a4f2-1e2a-518e-8dcc-f842aa223713"))
 (label "LOOP_PLUS" (at 196.85 72.39 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "82a320b2-6be6-51db-afd4-abe16f6c3867"))
@@ -77,4 +419,16 @@
 (label "OPTO_BASE" (at 440.69 134.62 0) (effects (font (size .95 .95)) (justify left bottom)) (uuid "222747e9-9051-5260-b70d-d70a14a88210"))
 (wire (pts (xy 463.55 134.62) (xy 471.17 134.62)) (stroke (width 0) (type default)) (uuid "4f52fbb5-a2a9-5229-bc3c-ff3058f98103"))
 (label "HEALTH_RAW" (at 471.17 134.62 0) (effects (font (size .95 .95)) (justify left bottom)) (uuid "9ae8b3bf-f971-59a6-b7ac-4a2cb6b6ea91"))
-(text "R84 is optional (DNP). Evaluate turn-off and worst-case healthy voltage before fitting." (at 20 380.24 0) (effects (font (size 1 1)) (justify left)) (uuid "cb6230f0-24d4-5d63-a5e9-ee60637baf5e")))
+(text "R84 is optional (DNP). Evaluate turn-off and worst-case healthy voltage before fitting." (at 20 380.24 0) (effects (font (size 1 1)) (justify left)) (uuid "cb6230f0-24d4-5d63-a5e9-ee60637baf5e"))
+  (wire (pts (xy 64.77 92.71) (xy 59.69 92.71)) (stroke (width 0) (type default)) (uuid "cebe84d1-a4f5-5b6c-9711-a85155b97ec3"))
+  (label "OPTO_A" (at 59.69 92.71 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "8b2dba06-b674-5a41-b2de-1d18a57fd41c"))
+  (wire (pts (xy 64.77 97.79) (xy 59.69 97.79)) (stroke (width 0) (type default)) (uuid "a4359763-de27-5d7b-97a8-08ad807baad1"))
+  (label "LOOP_RET" (at 59.69 97.79 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "d78552f4-ce6d-502e-962e-343c05c93fec"))
+  (no_connect (at 67.31 95.25) (uuid "7967f428-5696-5284-a137-ce8e384e0e40"))
+  (wire (pts (xy 80.01 97.79) (xy 85.09 97.79)) (stroke (width 0) (type default)) (uuid "d071cbbe-5927-5989-b8e9-170cdb30a9c9"))
+  (label "HEALTH_RAW" (at 85.09 97.79 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "481c1e13-68b1-5334-b1d4-2a655cd8e8fc"))
+  (wire (pts (xy 80.01 95.25) (xy 85.09 95.25)) (stroke (width 0) (type default)) (uuid "44cfe7c9-964b-55d0-a607-ed3ecb57e7a5"))
+  (label "SH_3V3" (at 85.09 95.25 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "40f3783a-6398-5473-bc50-f2c90df5b614"))
+  (wire (pts (xy 80.01 92.71) (xy 85.09 92.71)) (stroke (width 0) (type default)) (uuid "cb7d503e-f424-5158-a77c-53fe68a622ef"))
+  (label "OPTO_BASE" (at 85.09 92.71 0) (effects (font (size .95 .95)) (justify left bottom)) (uuid "f96dc5b9-7f61-5134-ad06-e3f3b4b5e476"))
+)

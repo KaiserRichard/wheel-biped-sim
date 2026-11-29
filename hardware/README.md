@@ -55,3 +55,9 @@ flowchart LR
 **FROM FILE / UNKNOWN** · These are **design-only learning boards**. No parts were purchased and the boards were never fabricated or powered. ERC and DRC check the configured schematic and layout rules. Thermal margin, load transients and e-stop behavior still require physical verification. Some component bodies are unavailable in the 3D library and appear as pads or outlines.
 
 **FROM FILE** · The power board builds on the owner's earlier private **Edge AI Smart Power Module** project, carrying forward its input protection, buck rails, power monitoring and test-point organization. The control board follows the MCU pin and peripheral map in Trần Nguyên Bình's MIT-licensed **DM-jump CtrlBoard-H7** configuration. Library licensing and attribution are documented in [NOTICE.md](../NOTICE.md).
+
+## Pin review, 29 Nov 2026 (design only)
+
+- **AUX and power-board:** custom IC symbols were checked pin by pin against the stock KiCad library and vendor drawings and replaced with stock symbols where one exists. ERC 0 errors, DRC 0 errors, schematic and PCB in parity. Per-board notes: [AUX](AUX/PIN_REVIEW.md), [power-board](power-board/PIN_REVIEW.md). Current schematics are the SVGs in each board's `schematics/` folder; the `schematic.pdf` files show the earlier revision.
+- **CAN connectors J5-J7 on the controller boards:** pin 4 is +5 V, pin 3 is ground. See [the correction](CORRECTION_J5_J7.md).
+- The controller boards and the motor power board have reviewed fixes that are not published yet.

@@ -76,6 +76,8 @@ Three boards designed in KiCad 9 for a 6S battery (18.0–25.2 V). Design only: 
 
 Renders show archived layouts; the newest power and control revisions are listed in [hardware/README.md](hardware/README.md).
 
+Pin review (29 Nov): the 6S power board passed a pin-by-pin symbol check, and the controller CAN connector pinout was corrected (pin 4 is +5 V). New renders: [top](media/hardware/power-board-rev3/pcb-top.png), [bottom](media/hardware/power-board-rev3/pcb-bottom.png), [3D](media/hardware/power-board-rev3/pcb-3d.png). Details in [hardware/README.md](hardware/README.md#pin-review-29-nov-2026-design-only).
+
 ## What's inside
 
 | Area | What it is | Read more |

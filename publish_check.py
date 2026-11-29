@@ -101,6 +101,12 @@ STL_ALLOWLIST = {
 FORBIDDEN_DIRS = {".venv", "venv", ".env", ".aws", ".agents", ".co" + "dex", ".cl" + "aude", "__pycache__", ".pytest_cache"}
 # Only these reviewed PNG paths and exact bytes are accepted.
 PNG_ALLOWLIST = {
+    'media/hardware/AUX-rev3/pcb-3d.png': '4b5ed95a89a133915febff41c82d63a430f6d7de1efcabe140346b41e13385b7',
+    'media/hardware/AUX-rev3/pcb-bottom.png': '20fb0514cda8f8332115d4b048e5f9018024a0d943a481fa53993967015c49f4',
+    'media/hardware/AUX-rev3/pcb-top.png': '789ea6cb5212f6a317d2a89efb01acf825b18546587c836b6a646680ab44c40e',
+    'media/hardware/power-board-rev3/pcb-3d.png': '99c55c7006b7240b244a787318a57fc064d98cf49527fdc209fb582a1d589f64',
+    'media/hardware/power-board-rev3/pcb-bottom.png': '001f69a7dbfcaf3300271f1939f662b51b4f684006ba2590a6014c047b910050',
+    'media/hardware/power-board-rev3/pcb-top.png': '268f30470ec8c2493ec225ea84f5d391bf197f1b06132396d0a2cb955473f714',
     'media/figures/simulink/M12/M12_controller.png': '359559d188275ea8e50d6fffbf3517b0c4999814acfd7e61003053788bbbde54',
     'media/figures/simulink/M12/M12_mechanics.png': '9f003f9187eafca6e93855dfa35b171ef8d9b8a2e1757d88c612a9ef531282ae',
     'media/figures/simulink/M12/M12_overview.png': '3873452e1fcaa2135e3fd309185d2bb5579b187fd4637ff1bbd7491ca146bdbb',
