@@ -1,12 +1,11 @@
-"""Reduced hardware design checks based on the S13 CSV sweeps."""
+﻿"""Reduced hardware design checks based on the S13 CSV sweeps."""
 from pathlib import Path
 import csv
 import math
-import argparse
 from PIL import Image, ImageDraw, ImageFont
 
 HERE=Path(__file__).resolve().parent
-S13=None
+S13=HERE.parent/'S13_power_safety'
 CAPS=(1.0,4.7,10.0,22.0)
 PACK=25.2
 RES_NOM=3.0
@@ -17,8 +16,6 @@ OFFSET=2.5*(100e3/294e3)
 TRACE_DT=.0001
 
 def load_rows(name):
-    if S13 is None:
-        raise ValueError('Set --s13-dir to the external source CSV directory')
     with (S13/name).open(newline='',encoding='utf-8-sig') as fh:
         return list(enumerate(csv.DictReader(fh),2))
 
@@ -108,10 +105,6 @@ def plot():
         draw.text((lx+44,746),label,font=small,fill='#253932',anchor='lm')
     im.save(HERE/'precharge_sensitivity.png')
 
-if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--s13-dir', type=Path, required=True)
-    S13=parser.parse_args().s13_dir
-    run()
+if __name__=='__main__': run()
 
 

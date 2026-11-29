@@ -1,4 +1,4 @@
-ref,pin,kicad_name,reviewed_function,comparison,reference_section,manufacturer_source
+﻿ref,pin,kicad_name,reviewed_function,comparison,reference_section,manufacturer_source
 U1,1,ADJ,ADJ,MATCH,TO-220 NDE front view,https://www.ti.com/lit/ds/symlink/lm317hv-mil.pdf
 U1,2,OUT,OUT,MATCH,TO-220 NDE front view,https://www.ti.com/lit/ds/symlink/lm317hv-mil.pdf
 U1,3,IN,IN,MATCH,TO-220 NDE front view,https://www.ti.com/lit/ds/symlink/lm317hv-mil.pdf
@@ -212,7 +212,7 @@ RS1,2,I−_stud,I− stud,MAPPED,Page 2; schematic numbering; 60 mm studs and 17
 RS1,3,S+,S+,MAPPED,Page 2; schematic numbering; 60 mm studs and 17.65 mm nominal sense pitch. Assembly fit pending,https://www.vishay.com/docs/30355/wsbs8518-35.pdf
 RS1,4,S−,S−,MAPPED,Page 2; schematic numbering; 60 mm studs and 17.65 mm nominal sense pitch. Assembly fit pending,https://www.vishay.com/docs/30355/wsbs8518-35.pdf
 BT1,all,,,UNVERIFIED,Pack terminals logical,
-X1,all,,,UNVERIFIED,AUX harness endpoint,
+X1,all,,,UNVERIFIED,stop-logic harness endpoint,
 X2,all,,,UNVERIFIED,Hip supply endpoint,
 X3,all,,,UNVERIFIED,Hip supply endpoint,
 X4,all,,,UNVERIFIED,Hip supply endpoint,

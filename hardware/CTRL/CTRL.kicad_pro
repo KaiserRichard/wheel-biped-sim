@@ -226,7 +226,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|2946400|1244600|1584c087-a22f-5c1c-83e8-f167ab4b7e36|5fa9aeef-30a2-5dd4-b3bd-98b518cddaf2|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022",
+        "TPS3808 RESET is open drain per TI datasheet section 7. The two supervisors intentionally share the pulled-up NRST net."
+      ],
+      [
+        "pin_to_pin|571500|647700|2400878e-434f-4964-a0c9-885480970971|2c55e435-2630-41bf-92bb-5fba382d06f7|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb44|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb44|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb44",
+        "The IMU sensor SPI connection joins SDO1 and SDO2 on MISO. The independent active-low selects must be mutually exclusive."
+      ],
+      [
+        "pin_to_pin|723900|2108200|81bc914f-786c-4b7f-8ea6-091461bb2170|4e039e65-abdd-4108-9165-eeb7622e80c2|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb22|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb22|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb22",
+        "STM32H723 VCAP pins 48 and 73 share the internal VCORE node. ST AN5419 Figure 4 shows the common node and both stabilization capacitors."
+      ]
+    ],
     "meta": {
       "version": 0
     },

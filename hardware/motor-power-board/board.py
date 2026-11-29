@@ -1,4 +1,4 @@
-import os,sys,json,xml.etree.ElementTree as ET
+﻿import os,sys,json,xml.etree.ElementTree as ET
 from pathlib import Path
 import pcbnew as pcb
 

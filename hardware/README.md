@@ -60,4 +60,5 @@ flowchart LR
 
 - **AUX and power-board:** custom IC symbols were checked pin by pin against the stock KiCad library and vendor drawings and replaced with stock symbols where one exists. ERC 0 errors, DRC 0 errors, schematic and PCB in parity. Per-board notes: [AUX](AUX/PIN_REVIEW.md), [power-board](power-board/PIN_REVIEW.md). Current schematics are the SVGs in each board's `schematics/` folder; the `schematic.pdf` files show the earlier revision.
 - **CAN connectors J5-J7 on the controller boards:** pin 4 is +5 V, pin 3 is ground. See [the correction](CORRECTION_J5_J7.md).
-- The controller boards and the motor power board have reviewed fixes that are not published yet.
+- **Controller boards (CTRL and control-board):** custom symbols replaced with stock-equivalent ones and pin-checked; ERC 0 errors, DRC 0 errors, parity 0, netlist unchanged. Notes: [CTRL](CTRL/PIN_REVIEW.md), [control-board](control-board/PIN_REVIEW.md).
+- **Motor power board:** re-placed from the current schematic and routed (power paths first, ground poured and stitched). DRC 0 rule errors, ERC 0, parity 0. **Two connections are still open and the K4 relay's drill map is unconfirmed** (no holes drilled in its footprint), so this layout is not ready for fabrication. Notes: [motor-power-board](motor-power-board/PIN_REVIEW.md).

@@ -78,6 +78,11 @@ Renders show archived layouts; the newest power and control revisions are listed
 
 Pin review (29 Nov): the 6S power board passed a pin-by-pin symbol check, and the controller CAN connector pinout was corrected (pin 4 is +5 V). New renders: [top](media/hardware/power-board-rev3/pcb-top.png), [bottom](media/hardware/power-board-rev3/pcb-bottom.png), [3D](media/hardware/power-board-rev3/pcb-3d.png). Details in [hardware/README.md](hardware/README.md#pin-review-29-nov-2026-design-only).
 
+<table>
+<tr><th>Control board (rev 3)</th><th>Motor power board (rev 3, routing in review)</th></tr>
+<tr><td align="center"><a href="media/hardware/control-board-rev3/pcb-3d.png"><img src="media/hardware/control-board-rev3/pcb-3d.png" width="320" alt="3D render of the control board, revision 3"></a></td><td align="center"><a href="media/hardware/motor-power-board-rev3/pcb-3d.png"><img src="media/hardware/motor-power-board-rev3/pcb-3d.png" width="320" alt="3D render of the routed motor power board, revision 3"></a></td></tr>
+</table>
+
 ## What's inside
 
 | Area | What it is | Read more |

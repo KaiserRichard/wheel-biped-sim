@@ -12,10 +12,437 @@
     (symbol "H723:R_std" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "R" (at 0 5.08 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:R_0805_2012Metric" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "R_std_0_1" (rectangle (start -10.16 3.81) (end 10.16 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "R_std_1_1" (pin passive line (at -15.24 1.27 0) (length 5.08) (name "1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at -15.24 -1.27 0) (length 5.08) (name "2" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1 1)))))))
     (symbol "H723:TP" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "TP" (at 0 6.35 0) (effects (font (size 1.27 1.27)))) (property "Value" "TP" (at 0 3.81 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:TestPoint_Pad_D1.5mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "TP_0_1" (rectangle (start -10.16 2.54) (end 10.16 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "TP_1_1" (pin passive line (at -15.24 0 0) (length 5.08) (name "1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1 1)))))))
     (symbol "H723:C_std" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "C" (at 0 5.08 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:C_0805_2012Metric" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "C_std_0_1" (rectangle (start -10.16 3.81) (end 10.16 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "C_std_1_1" (pin passive line (at -15.24 1.27 0) (length 5.08) (name "1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at -15.24 -1.27 0) (length 5.08) (name "2" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1 1)))))))
-    (symbol "H723:U1_TPS54360" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 16.51 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPS54360" (at 0 13.97 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "U1_TPS54360_0_1" (rectangle (start -10.16 12.7) (end 10.16 -12.7) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "U1_TPS54360_1_1" (pin passive line (at -15.24 10.16 0) (length 5.08) (name "BOOT" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1 1))))) (pin power_in line (at -15.24 7.62 0) (length 5.08) (name "VIN" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1 1))))) (pin input line (at -15.24 5.08 0) (length 5.08) (name "EN" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1 1))))) (pin passive line (at -15.24 2.54 0) (length 5.08) (name "RT/CLK" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1 1))))) (pin input line (at -15.24 0 0) (length 5.08) (name "FB" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1 1))))) (pin passive line (at -15.24 -2.54 0) (length 5.08) (name "COMP" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1 1))))) (pin power_in line (at -15.24 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1 1))))) (pin power_out line (at -15.24 -7.62 0) (length 5.08) (name "SW" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1 1))))) (pin power_in line (at -15.24 -10.16 0) (length 5.08) (name "EP_GND" (effects (font (size 1.0 1.0)))) (number "9" (effects (font (size 1 1)))))))
+    (symbol "Regulator_Switching:TPS54360DDA"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -7.62 11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS54360DDA"
+			(at -7.62 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TI_SO-PowerPAD-8_ThermalVias"
+			(at 1.27 -11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54360.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "3.5A, Step Down DC-DC Converter with Eco-mode, 4.5-60V Input Voltage, PowerSO-8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "Step-Down DC-DC Switching Regulator High Voltage High Frequency"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TI*SO*PowerPAD*ThermalVias*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TPS54360DDA_0_1"
+			(rectangle
+				(start -7.62 7.62)
+				(end 7.62 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS54360DDA_1_1"
+			(pin power_in line
+				(at -10.16 5.08 0)
+				(length 2.54)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 0 0)
+				(length 2.54)
+				(name "RT/CLK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -7.62 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -12.7 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -12.7 90)
+				(length 2.54)
+				(name "GNDPAD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 5.08 180)
+				(length 2.54)
+				(name "BOOT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "SW"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "COMP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -7.62 180)
+				(length 2.54)
+				(name "FB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
     (symbol "H723:D3" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "B360A 60V 3A" (at 0 5.08 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:D_SMA" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "D3_0_1" (rectangle (start -10.16 3.81) (end 10.16 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "D3_1_1" (pin passive line (at -15.24 1.27 0) (length 5.08) (name "A" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1 1))))) (pin passive line (at -15.24 -1.27 0) (length 5.08) (name "K" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1 1)))))))
     (symbol "H723:L1" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "L" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "15uH 4A" (at 0 5.08 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:L_Bourns_SRP1038C_10.0x10.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "L1_0_1" (rectangle (start -10.16 3.81) (end 10.16 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "L1_1_1" (pin passive line (at -15.24 1.27 0) (length 5.08) (name "1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1 1))))) (pin power_out line (at -15.24 -1.27 0) (length 5.08) (name "2" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1 1)))))))
-    (symbol "H723:U2_AP2112K" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 11.43 0) (effects (font (size 1.27 1.27)))) (property "Value" "AP2112K-3.3" (at 0 8.89 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:SOT-23-5" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "U2_AP2112K_0_1" (rectangle (start -10.16 7.62) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "U2_AP2112K_1_1" (pin power_in line (at -15.24 5.08 0) (length 5.08) (name "VIN" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1 1))))) (pin power_in line (at -15.24 2.54 0) (length 5.08) (name "GND" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1 1))))) (pin input line (at -15.24 0 0) (length 5.08) (name "EN" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1 1))))) (pin no_connect line (at -15.24 -2.54 0) (length 5.08) (name "NC" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1 1))))) (pin power_out line (at -15.24 -5.08 0) (length 5.08) (name "VOUT" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1 1)))))))
+    (symbol "Regulator_Linear:AP2112K-3.3"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -5.08 5.715 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AP2112K-3.3"
+			(at 0 5.715 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 0 8.255 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "linear regulator ldo fixed positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23?5*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "AP2112K-3.3_0_1"
+			(rectangle
+				(start -5.08 4.445)
+				(end 5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "AP2112K-3.3_1_1"
+			(pin power_in line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 5.08 0 180)
+				(length 2.54)
+				(hide yes)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "VOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
     (symbol "H723:FB" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "FB" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "600R@100MHz" (at 0 5.08 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:L_0805_2012Metric" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "FB_0_1" (rectangle (start -10.16 3.81) (end 10.16 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "FB_1_1" (pin passive line (at -15.24 1.27 0) (length 5.08) (name "1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at -15.24 -1.27 0) (length 5.08) (name "2" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1 1)))))))
     (symbol "H723:PWR_FLAG" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "#FLG" (at 0 1.905 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 0 3.81 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Special symbol for telling ERC where power comes from" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "ki_keywords" "flag power" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "PWR_FLAG_0_0" (pin power_out line (at 0 0 90) (length 0) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0) (type default)) (fill (type none)))) (embedded_fonts no))
     (symbol "HW1:Capacitor" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 4.27 0) (effects (font (size 1 1)))) (property "Value" "Capacitor" (at 0 2.27 0) (effects (font (size 1 1)))) (symbol "Capacitor_0_1" (polyline (pts (xy -1.27 -2) (xy -1.27 2)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy 1.27 -2) (xy 1.27 2)) (stroke (width .254) (type default)) (fill (type none)))) (symbol "Capacitor_1_1" (pin passive line (at -3.81 0.0 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at 3.81 0.0 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))))
@@ -32,7 +459,7 @@
   (symbol (lib_id "H723:C_std") (at 50.8 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000009") (property "Reference" "C1" (at 50.8 78.74 0) (effects (font (size 1.27 1.27)))) (property "Value" "47uF 100V" (at 50.8 81.28 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:CP_Elec_10x10" (at 50.8 86.36 0) (effects (font (size 1 1)) hide)) (property "MPN" "UUX2A470MNL1GS" (at 50.8 86.36 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.nichicon.co.jp/_assets/images/products/catalog/corporate/digital/Chip_Type_Aluminum_Electrolytic_Capacitors_J.pdf" (at 50.8 86.36 0) (effects (font (size 1 1)) (hide yes))))
   (symbol (lib_id "H723:C_std") (at 91.44 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000010") (property "Reference" "C2" (at 91.44 78.74 0) (effects (font (size 1.27 1.27)))) (property "Value" "2.2uF 100V X7R" (at 91.44 81.28 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:C_0805_2012Metric" (at 91.44 86.36 0) (effects (font (size 1 1)) hide)) (property "MPN" "C2012X7R2A225K125AC" (at 91.44 86.36 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R2A225K125AC" (at 91.44 86.36 0) (effects (font (size 1 1)) (hide yes))))
   (symbol (lib_id "H723:C_std") (at 132.08 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000011") (property "Reference" "C3" (at 132.08 78.74 0) (effects (font (size 1.27 1.27)))) (property "Value" "100nF 100V" (at 132.08 81.28 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:C_0805_2012Metric" (at 132.08 86.36 0) (effects (font (size 1 1)) hide)))
-  (symbol (lib_id "H723:U1_TPS54360") (at 172.72 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000012") (property "Reference" "U1" (at 172.72 69.85 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPS54360" (at 172.72 72.39 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm" (at 172.72 86.36 0) (effects (font (size 1 1)) hide)))
+  (symbol (lib_id "Regulator_Switching:TPS54360DDA") (at 172.72 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000012") (property "Reference" "U1" (at 172.72 69.85 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPS54360" (at 172.72 72.39 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:TI_SO-PowerPAD-8_OnBoardThermalVias" (at 172.72 86.36 0) (effects (font (size 1 1)) hide)))
   (symbol (lib_id "H723:R_std") (at 213.36 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000013") (property "Reference" "R1" (at 213.36 78.74 0) (effects (font (size 1.27 1.27)))) (property "Value" "100k" (at 213.36 81.28 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:R_0805_2012Metric" (at 213.36 86.36 0) (effects (font (size 1 1)) hide)))
   (symbol (lib_id "H723:R_std") (at 254.0 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000014") (property "Reference" "R2" (at 254.0 78.74 0) (effects (font (size 1.27 1.27)))) (property "Value" "10k" (at 254.0 81.28 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:R_0805_2012Metric" (at 254.0 86.36 0) (effects (font (size 1 1)) hide)))
   (symbol (lib_id "H723:R_std") (at 294.64 86.36 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000015") (property "Reference" "R5" (at 294.64 78.74 0) (effects (font (size 1.27 1.27)))) (property "Value" "232k 1%" (at 294.64 81.28 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:R_0805_2012Metric" (at 294.64 86.36 0) (effects (font (size 1 1)) hide)))
@@ -47,7 +474,7 @@
   (symbol (lib_id "H723:C_std") (at 294.64 127.0 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000024") (property "Reference" "C5" (at 294.64 119.38 0) (effects (font (size 1.27 1.27)))) (property "Value" "47uF 10V" (at 294.64 121.92 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:CP_Elec_6.3x5.8" (at 294.64 127.0 0) (effects (font (size 1 1)) hide)))
   (symbol (lib_id "H723:C_std") (at 335.28 127.0 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000025") (property "Reference" "C6" (at 335.28 119.38 0) (effects (font (size 1.27 1.27)))) (property "Value" "22uF 10V" (at 335.28 121.92 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:C_0805_2012Metric" (at 335.28 127.0 0) (effects (font (size 1 1)) hide)))
   (symbol (lib_id "H723:C_std") (at 375.92 127.0 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000026") (property "Reference" "C7" (at 375.92 119.38 0) (effects (font (size 1.27 1.27)))) (property "Value" "100nF 16V" (at 375.92 121.92 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:C_0805_2012Metric" (at 375.92 127.0 0) (effects (font (size 1 1)) hide)))
-  (symbol (lib_id "H723:U2_AP2112K") (at 50.8 167.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000027") (property "Reference" "U2" (at 50.8 156.21 0) (effects (font (size 1.27 1.27)))) (property "Value" "AP2112K-3.3" (at 50.8 158.75 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:SOT-23-5" (at 50.8 167.64 0) (effects (font (size 1 1)) hide)))
+  (symbol (lib_id "Regulator_Linear:AP2112K-3.3") (at 50.8 167.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000027") (property "Reference" "U2" (at 50.8 156.21 0) (effects (font (size 1.27 1.27)))) (property "Value" "AP2112K-3.3" (at 50.8 158.75 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:SOT-23-5" (at 50.8 167.64 0) (effects (font (size 1 1)) hide)))
   (symbol (lib_id "H723:C_std") (at 91.44 167.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000028") (property "Reference" "C10" (at 91.44 160.02 0) (effects (font (size 1.27 1.27)))) (property "Value" "4.7uF 10V" (at 91.44 162.56 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:C_0805_2012Metric" (at 91.44 167.64 0) (effects (font (size 1 1)) hide)))
   (symbol (lib_id "H723:C_std") (at 132.08 167.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000029") (property "Reference" "C11" (at 132.08 160.02 0) (effects (font (size 1.27 1.27)))) (property "Value" "4.7uF 10V" (at 132.08 162.56 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:C_0805_2012Metric" (at 132.08 167.64 0) (effects (font (size 1 1)) hide)))
   (symbol (lib_id "H723:C_std") (at 172.72 167.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "83910dd9-7b31-43d3-a6a5-b10000000030") (property "Reference" "C12" (at 172.72 160.02 0) (effects (font (size 1.27 1.27)))) (property "Value" "100nF 16V" (at 172.72 162.56 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "H723:C_0805_2012Metric" (at 172.72 167.64 0) (effects (font (size 1 1)) hide)))
@@ -109,24 +536,24 @@
   (global_label "+24V_LOAD" (shape bidirectional) (at 114.3 85.09 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "75718c8e-957a-4428-b95c-66a3aacb52d8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 114.3 85.09 180) (effects (font (size 1 1)) hide)))
   (wire (pts (xy 116.84 87.63) (xy 114.3 87.63)) (stroke (width 0) (type default)) (uuid "9598d0a2-21e4-4997-8de2-80da2b8753fa"))
   (global_label "GND" (shape bidirectional) (at 114.3 87.63 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "5beebc42-761b-4436-bdf7-94569fc07015") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 114.3 87.63 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 76.2) (xy 154.94 76.2)) (stroke (width 0) (type default)) (uuid "f32631e9-95a9-4739-a2d4-4deba356a6cc"))
-  (global_label "BOOT" (shape bidirectional) (at 154.94 76.2 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "bf5ad3d7-179d-4743-ad98-0422124d2c6f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 76.2 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 78.74) (xy 154.94 78.74)) (stroke (width 0) (type default)) (uuid "cf3e1c51-6b85-461d-b700-82ebceaf2dfc"))
-  (global_label "+24V_LOAD" (shape bidirectional) (at 154.94 78.74 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "d3f25367-3d4f-406b-85a4-eb7213bdd1a2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 78.74 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 81.28) (xy 154.94 81.28)) (stroke (width 0) (type default)) (uuid "444900a8-c9c9-4234-b1a3-20f78d6cd13a"))
-  (global_label "EN_BUCK" (shape bidirectional) (at 154.94 81.28 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "cc1959d6-764b-4ada-9f1e-30bd79d9bb0b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 81.28 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 83.82) (xy 154.94 83.82)) (stroke (width 0) (type default)) (uuid "be58b77f-e741-47c8-b11a-dccaf18a38f7"))
-  (global_label "RT_CLK" (shape bidirectional) (at 154.94 83.82 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "af210c0c-325b-4216-be0e-15be4bf2cd0e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 83.82 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 86.36) (xy 154.94 86.36)) (stroke (width 0) (type default)) (uuid "1d901e97-3d74-4fed-ade7-8681c32114fa"))
-  (global_label "FB_BUCK" (shape bidirectional) (at 154.94 86.36 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "85735f9d-8f3d-49bd-bdcc-a8f478d63968") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 86.36 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 88.9) (xy 154.94 88.9)) (stroke (width 0) (type default)) (uuid "e7760067-5efd-4401-b830-d352aad95d62"))
-  (global_label "COMP_BUCK" (shape bidirectional) (at 154.94 88.9 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "3fa45f8d-788f-41c7-8572-051b70d27eaa") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 88.9 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 91.44) (xy 154.94 91.44)) (stroke (width 0) (type default)) (uuid "b772637f-941f-4c7c-a0e3-79af4d0f16ee"))
-  (global_label "GND" (shape bidirectional) (at 154.94 91.44 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "4fc07087-0de9-4e2b-b199-42c440dd99f4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 91.44 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 93.98) (xy 154.94 93.98)) (stroke (width 0) (type default)) (uuid "5221590a-825c-4eb7-ac59-eae8aa42ef6f"))
-  (global_label "SW_BUCK" (shape bidirectional) (at 154.94 93.98 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "f1e78cb1-86b8-44a0-9bb0-48949849d49e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 93.98 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 157.48 96.52) (xy 154.94 96.52)) (stroke (width 0) (type default)) (uuid "b3f8cae2-97ba-47ef-b4ba-5c4d1bc67617"))
-  (global_label "GND" (shape bidirectional) (at 154.94 96.52 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "c7d5d425-af15-41c6-9ef1-b2a0b4b3c3c1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 96.52 180) (effects (font (size 1 1)) hide)))
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   (wire (pts (xy 198.12 85.09) (xy 195.58 85.09)) (stroke (width 0) (type default)) (uuid "dafbe423-f5bb-4a0d-a63c-ad033e5925a2"))
   (global_label "+24V_LOAD" (shape bidirectional) (at 195.58 85.09 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "fdbcd306-c3da-4a7b-abf9-0fd419065d77") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 85.09 180) (effects (font (size 1 1)) hide)))
   (wire (pts (xy 198.12 87.63) (xy 195.58 87.63)) (stroke (width 0) (type default)) (uuid "14f276da-0e40-4139-bae7-974c0cbea154"))
@@ -183,15 +610,15 @@
   (global_label "+5V" (shape bidirectional) (at 358.14 125.73 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "c5ca485a-e534-4db5-8ab8-e6b1c5cfb51f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 358.14 125.73 180) (effects (font (size 1 1)) hide)))
   (wire (pts (xy 360.68 128.27) (xy 358.14 128.27)) (stroke (width 0) (type default)) (uuid "5737cec9-51b7-4f6a-b8c1-1620cb09836a"))
   (global_label "GND" (shape bidirectional) (at 358.14 128.27 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "55f66f12-afdd-4cd4-809e-dc1fe53f4df2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 358.14 128.27 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 35.56 162.56) (xy 33.02 162.56)) (stroke (width 0) (type default)) (uuid "111c48c5-da7a-44bc-8c20-88c88779a970"))
-  (global_label "+5V" (shape bidirectional) (at 33.02 162.56 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "2d5471fe-87a0-4ed5-89c2-f1451be58e0b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 162.56 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 35.56 165.1) (xy 33.02 165.1)) (stroke (width 0) (type default)) (uuid "935fc041-7703-40c1-aa68-d7ff176560e8"))
-  (global_label "GND" (shape bidirectional) (at 33.02 165.1 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "9c20726e-39ef-4518-a32c-7d2899920d9f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 165.1 180) (effects (font (size 1 1)) hide)))
-  (wire (pts (xy 35.56 167.64) (xy 33.02 167.64)) (stroke (width 0) (type default)) (uuid "209d44dc-9760-43bf-9276-c0b54258a1b9"))
-  (global_label "+5V" (shape bidirectional) (at 33.02 167.64 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "52573a93-790e-4792-921d-f85cd1874f48") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 167.64 180) (effects (font (size 1 1)) hide)))
-  (no_connect (at 35.56 170.18) (uuid "4b2597b6-4e37-4b3c-bece-a30b28bef92a"))
-  (wire (pts (xy 35.56 172.72) (xy 33.02 172.72)) (stroke (width 0) (type default)) (uuid "0cf524b8-29ad-4e72-8b15-7f532b22284e"))
-  (global_label "+3V3" (shape bidirectional) (at 33.02 172.72 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "c05fbd70-6bdc-4a57-aefd-ddf2f5818495") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 172.72 180) (effects (font (size 1 1)) hide)))
+  
+  
+  
+  
+  
+  
+  
+  
+  
   (wire (pts (xy 76.2 166.37) (xy 73.66 166.37)) (stroke (width 0) (type default)) (uuid "040561ff-1185-4624-a54c-4aa4108e7575"))
   (global_label "+5V" (shape bidirectional) (at 73.66 166.37 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "69ca3fa0-5361-4d05-9884-a74c3051bb90") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 166.37 180) (effects (font (size 1 1)) hide)))
   (wire (pts (xy 76.2 168.91) (xy 73.66 168.91)) (stroke (width 0) (type default)) (uuid "ed4707a3-5a48-4e16-952f-ff0d0aeadeb7"))
@@ -252,4 +679,32 @@
   (wire (pts (xy 334.01 233.68) (xy 337.82 233.68)) (stroke (width 0) (type default)) (uuid "f37b9148-cd5c-5927-9bf1-3115dd1b72bb"))
   (global_label "GND" (shape bidirectional) (at 337.82 233.68 0) (effects (font (size 1 1)) (justify left)) (uuid "5ac40da1-323f-5a50-bc51-5ca40f1f1e43"))
   (text "C109 supplements the local high-frequency input capacitance at the controller buck." (at 286 241 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "e67fb1f9-f464-5dc6-b19c-93cf223e2f7d"))
+
+  (wire (pts (xy 182.88 81.28) (xy 187.96 81.28)) (stroke (width 0) (type default)) (uuid "f32631e9-95a9-4739-a2d4-4deba356a6cc"))
+  (global_label "BOOT" (shape bidirectional) (at 187.96 81.28 0) (effects (font (size 0.85 0.85)) (justify left)) (uuid "bf5ad3d7-179d-4743-ad98-0422124d2c6f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 76.2 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 162.56 81.28) (xy 157.48 81.28)) (stroke (width 0) (type default)) (uuid "cf3e1c51-6b85-461d-b700-82ebceaf2dfc"))
+  (global_label "+24V_LOAD" (shape bidirectional) (at 157.48 81.28 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "d3f25367-3d4f-406b-85a4-eb7213bdd1a2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 78.74 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 162.56 93.98) (xy 157.48 93.98)) (stroke (width 0) (type default)) (uuid "444900a8-c9c9-4234-b1a3-20f78d6cd13a"))
+  (global_label "EN_BUCK" (shape bidirectional) (at 157.48 93.98 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "cc1959d6-764b-4ada-9f1e-30bd79d9bb0b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 81.28 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 162.56 86.36) (xy 157.48 86.36)) (stroke (width 0) (type default)) (uuid "be58b77f-e741-47c8-b11a-dccaf18a38f7"))
+  (global_label "RT_CLK" (shape bidirectional) (at 157.48 86.36 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "af210c0c-325b-4216-be0e-15be4bf2cd0e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 83.82 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 182.88 93.98) (xy 187.96 93.98)) (stroke (width 0) (type default)) (uuid "1d901e97-3d74-4fed-ade7-8681c32114fa"))
+  (global_label "FB_BUCK" (shape bidirectional) (at 187.96 93.98 0) (effects (font (size 0.85 0.85)) (justify left)) (uuid "85735f9d-8f3d-49bd-bdcc-a8f478d63968") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 86.36 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 182.88 88.9) (xy 187.96 88.9)) (stroke (width 0) (type default)) (uuid "e7760067-5efd-4401-b830-d352aad95d62"))
+  (global_label "COMP_BUCK" (shape bidirectional) (at 187.96 88.9 0) (effects (font (size 0.85 0.85)) (justify left)) (uuid "3fa45f8d-788f-41c7-8572-051b70d27eaa") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 88.9 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 170.18 99.06) (xy 170.18 102.87)) (stroke (width 0) (type default)) (uuid "b772637f-941f-4c7c-a0e3-79af4d0f16ee"))
+  (global_label "GND" (shape bidirectional) (at 170.18 102.87 270) (effects (font (size 0.85 0.85)) (justify right)) (uuid "4fc07087-0de9-4e2b-b199-42c440dd99f4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 91.44 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 182.88 86.36) (xy 187.96 86.36)) (stroke (width 0) (type default)) (uuid "5221590a-825c-4eb7-ac59-eae8aa42ef6f"))
+  (global_label "SW_BUCK" (shape bidirectional) (at 187.96 86.36 0) (effects (font (size 0.85 0.85)) (justify left)) (uuid "f1e78cb1-86b8-44a0-9bb0-48949849d49e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 93.98 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 172.72 99.06) (xy 172.72 102.87)) (stroke (width 0) (type default)) (uuid "b3f8cae2-97ba-47ef-b4ba-5c4d1bc67617"))
+  (global_label "GND" (shape bidirectional) (at 172.72 102.87 270) (effects (font (size 0.85 0.85)) (justify right)) (uuid "c7d5d425-af15-41c6-9ef1-b2a0b4b3c3c1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 154.94 96.52 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 43.18 165.1) (xy 38.1 165.1)) (stroke (width 0) (type default)) (uuid "111c48c5-da7a-44bc-8c20-88c88779a970"))
+  (global_label "+5V" (shape bidirectional) (at 38.1 165.1 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "2d5471fe-87a0-4ed5-89c2-f1451be58e0b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 162.56 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 50.8 175.26) (xy 50.8 179.07)) (stroke (width 0) (type default)) (uuid "935fc041-7703-40c1-aa68-d7ff176560e8"))
+  (global_label "GND" (shape bidirectional) (at 50.8 179.07 270) (effects (font (size 0.85 0.85)) (justify right)) (uuid "9c20726e-39ef-4518-a32c-7d2899920d9f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 165.1 180) (effects (font (size 1 1)) hide)))
+  (wire (pts (xy 43.18 167.64) (xy 38.1 167.64)) (stroke (width 0) (type default)) (uuid "209d44dc-9760-43bf-9276-c0b54258a1b9"))
+  (global_label "+5V" (shape bidirectional) (at 38.1 167.64 180) (effects (font (size 0.85 0.85)) (justify right)) (uuid "52573a93-790e-4792-921d-f85cd1874f48") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 167.64 180) (effects (font (size 1 1)) hide)))
+  (no_connect (at 55.88 167.64) (uuid "4b2597b6-4e37-4b3c-bece-a30b28bef92a"))
+  (wire (pts (xy 58.42 165.1) (xy 63.5 165.1)) (stroke (width 0) (type default)) (uuid "0cf524b8-29ad-4e72-8b15-7f532b22284e"))
+  (global_label "+3V3" (shape bidirectional) (at 63.5 165.1 0) (effects (font (size 0.85 0.85)) (justify left)) (uuid "c05fbd70-6bdc-4a57-aefd-ddf2f5818495") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 172.72 180) (effects (font (size 1 1)) hide)))
 )

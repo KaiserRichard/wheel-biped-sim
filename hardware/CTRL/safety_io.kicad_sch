@@ -8,13 +8,388 @@
     (symbol "HW1:Connector_4" (pin_names (offset .508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 8.08 0) (effects (font (size 1 1)))) (property "Value" "Connector_4" (at 0 6.08 0) (effects (font (size 1 1)))) (symbol "Connector_4_0_1" (rectangle (start -6.35 5.08) (end 6.35 -5.08) (stroke (width .254) (type default)) (fill (type background)))) (symbol "Connector_4_1_1" (pin passive line (at -8.89 3.81 0) (length 2.54) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at -8.89 1.27 0) (length 2.54) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin passive line (at -8.89 -1.27 0) (length 2.54) (name "3" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin passive line (at -8.89 -3.81 0) (length 2.54) (name "4" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1)))))))
     (symbol "HW1:Fuse" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property "Reference" "F" (at 0 4.27 0) (effects (font (size 1 1)))) (property "Value" "Fuse" (at 0 2.27 0) (effects (font (size 1 1)))) (symbol "Fuse_0_1" (rectangle (start -6.35 1.27) (end 6.35 -1.27) (stroke (width .254) (type default)) (fill (type background)))) (symbol "Fuse_1_1" (pin passive line (at -8.89 0.0 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at 8.89 0.0 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))))
     (symbol "HW1:Capacitor" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 4.27 0) (effects (font (size 1 1)))) (property "Value" "Capacitor" (at 0 2.27 0) (effects (font (size 1 1)))) (symbol "Capacitor_0_1" (polyline (pts (xy -1.27 -2) (xy -1.27 2)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy 1.27 -2) (xy 1.27 2)) (stroke (width .254) (type default)) (fill (type none)))) (symbol "Capacitor_1_1" (pin passive line (at -3.81 0.0 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at 3.81 0.0 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))))
-    (symbol "HW1:PESD3V3L2BT" (pin_names (offset .508)) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0 5.54 0) (effects (font (size 1 1)))) (property "Value" "PESD3V3L2BT" (at 0 3.54 0) (effects (font (size 1 1)))) (symbol "PESD3V3L2BT_0_1" (rectangle (start -6.35 2.54) (end 6.35 -2.54) (stroke (width .254) (type default)) (fill (type background)))) (symbol "PESD3V3L2BT_1_1" (pin passive line (at -8.89 1.27 0) (length 2.54) (name "IO1" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at -8.89 -1.27 0) (length 2.54) (name "IO2" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin passive line (at 8.89 0.0 180) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1)))))))
+    (symbol "HW1:PESD3V3L2BT" (pin_names (offset .508)) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0 5.54 0) (effects (font (size 1 1)))) (property "Value" "PESD3V3L2BT" (at 0 3.54 0) (effects (font (size 1 1)))) (symbol "PESD3V3L2BT_0_1" (rectangle (start -6.35 2.54) (end 6.35 -2.54) (stroke (width .254) (type default)) (fill (type background)))) (symbol "PESD3V3L2BT_1_1" (pin passive line (at -8.89 1.27 0) (length 2.54) (name "K1" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at -8.89 -1.27 0) (length 2.54) (name "K2" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin passive line (at 8.89 0.0 180) (length 2.54) (name "CC" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1)))))))
     (symbol "HW1:Connector_2" (pin_names (offset .508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 5.54 0) (effects (font (size 1 1)))) (property "Value" "Connector_2" (at 0 3.54 0) (effects (font (size 1 1)))) (symbol "Connector_2_0_1" (rectangle (start -6.35 2.54) (end 6.35 -2.54) (stroke (width .254) (type default)) (fill (type background)))) (symbol "Connector_2_1_1" (pin passive line (at -8.89 1.27 0) (length 2.54) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at -8.89 -1.27 0) (length 2.54) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))))
     (symbol "HW1:ESD_diode" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0 4.27 0) (effects (font (size 1 1)))) (property "Value" "ESD_diode" (at 0 2.27 0) (effects (font (size 1 1)))) (symbol "ESD_diode_0_1" (rectangle (start -6.35 1.27) (end 6.35 -1.27) (stroke (width .254) (type default)) (fill (type background)))) (symbol "ESD_diode_1_1" (pin passive line (at -8.89 0.0 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at 8.89 0.0 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))))
     (symbol "HW1:Series_or_pull_resistor" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 4.27 0) (effects (font (size 1 1)))) (property "Value" "Series_or_pull_resistor" (at 0 2.27 0) (effects (font (size 1 1)))) (symbol "Series_or_pull_resistor_0_1" (rectangle (start -6.35 1.27) (end 6.35 -1.27) (stroke (width .254) (type default)) (fill (type background)))) (symbol "Series_or_pull_resistor_1_1" (pin passive line (at -8.89 0.0 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at 8.89 0.0 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))))
     (symbol "HW1:Connector_8" (pin_names (offset .508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 13.16 0) (effects (font (size 1 1)))) (property "Value" "Connector_8" (at 0 11.16 0) (effects (font (size 1 1)))) (symbol "Connector_8_0_1" (rectangle (start -6.35 10.16) (end 6.35 -10.16) (stroke (width .254) (type default)) (fill (type background)))) (symbol "Connector_8_1_1" (pin passive line (at -8.89 8.89 0) (length 2.54) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin passive line (at -8.89 6.35 0) (length 2.54) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin passive line (at -8.89 3.81 0) (length 2.54) (name "3" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin passive line (at -8.89 1.27 0) (length 2.54) (name "4" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1))))) (pin passive line (at -8.89 -1.27 0) (length 2.54) (name "5" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1))))) (pin passive line (at -8.89 -3.81 0) (length 2.54) (name "6" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1))))) (pin passive line (at -8.89 -6.35 0) (length 2.54) (name "7" (effects (font (size 1 1)))) (number "7" (effects (font (size 1 1))))) (pin passive line (at -8.89 -8.89 0) (length 2.54) (name "8" (effects (font (size 1 1)))) (number "8" (effects (font (size 1 1)))))))
-    (symbol "HW1:TPS3808GxxDBV" (pin_names (offset .508)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 6.8100000000000005 0) (effects (font (size 1 1)))) (property "Value" "TPS3808GxxDBV" (at 0 4.8100000000000005 0) (effects (font (size 1 1)))) (symbol "TPS3808GxxDBV_0_1" (rectangle (start -6.35 3.81) (end 6.35 -3.81) (stroke (width .254) (type default)) (fill (type background)))) (symbol "TPS3808GxxDBV_1_1" (pin input line (at -8.89 2.54 0) (length 2.54) (name "MR_N" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin input line (at -8.89 0.0 0) (length 2.54) (name "SENSE" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1))))) (pin power_in line (at -8.89 -2.54 0) (length 2.54) (name "VDD" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1))))) (pin open_collector line (at 8.89 2.54 180) (length 2.54) (name "RESET_N" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin power_in line (at 8.89 0.0 180) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin passive line (at 8.89 -2.54 180) (length 2.54) (name "CT" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1)))))))
-    (symbol "HW1:SN74LVC1G08DBV" (pin_names (offset .508)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 6.8100000000000005 0) (effects (font (size 1 1)))) (property "Value" "SN74LVC1G08DBV" (at 0 4.8100000000000005 0) (effects (font (size 1 1)))) (symbol "SN74LVC1G08DBV_0_1" (rectangle (start -6.35 3.81) (end 6.35 -3.81) (stroke (width .254) (type default)) (fill (type background)))) (symbol "SN74LVC1G08DBV_1_1" (pin input line (at -8.89 2.54 0) (length 2.54) (name "A" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1))))) (pin input line (at -8.89 0.0 0) (length 2.54) (name "B" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin power_in line (at -8.89 -2.54 0) (length 2.54) (name "VCC" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1))))) (pin power_in line (at 8.89 1.27 180) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin output line (at 8.89 -1.27 180) (length 2.54) (name "Y" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1)))))))
+    (symbol "Power_Supervisor:TPS3808DBV"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS3808DBV"
+			(at 0 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at -2.54 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps3808.pdf"
+			(at -2.54 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Low-Quiescent-Current, Programmable-Delay Supervisory Circuit, SOT-23-6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "supply voltage supervisor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TPS3808DBV_0_1"
+			(rectangle
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS3808DBV_1_1"
+			(pin input line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "SENSE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 0 0)
+				(length 2.54)
+				(name "~{MR}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "CT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 7.62 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "~{RESET}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+    (symbol "74xGxx:74LVC1G08"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -5.08 7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC1G08"
+			(at 7.62 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "Single Gate AND LVC CMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "74LVC1G08_0_1"
+			(arc
+				(start 0 5.08)
+				(mid 5.0579 0)
+				(end 0 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -5.08) (xy -7.62 -5.08) (xy -7.62 5.08) (xy 0 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "74LVC1G08_1_1"
+			(pin input line
+				(at -15.24 2.54 0)
+				(length 7.62)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -2.54 0)
+				(length 7.62)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 10.16 270)
+				(length 5.08)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 0 180)
+				(length 7.62)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
     (symbol "HW1:Test_point" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property "Reference" "TP" (at 0 4.27 0) (effects (font (size 1 1)))) (property "Value" "Test_point" (at 0 2.27 0) (effects (font (size 1 1)))) (symbol "Test_point_0_1" (circle (center 0 0) (radius .8) (stroke (width .254) (type default)) (fill (type none)))) (symbol "Test_point_1_1" (pin passive line (at -2.54 0.0 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))))
   )
   (text "ExpressLRS receiver (CRSF, USART6)" (at 19 23 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "cda1405c-8401-5f75-a9e0-81a51aa27d19"))
@@ -170,30 +545,30 @@
   (text "Signed current uses an external midpoint bias. CAN carries per-axis fault and temperature." (at 19 214 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "652e7132-72b4-5485-a918-458aec86788c"))
   (text "External watchdog requires recurring valid edges and must time out on static high or low." (at 19 220 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "a7a9361c-08eb-53d2-86e0-096e89b2a39e"))
   (text "Rail supervisors, NRST and gated heartbeat" (at 241 107 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "f35291e7-8a01-5c22-8d29-78a7dcfc5693"))
-  (symbol (lib_id "HW1:TPS3808GxxDBV") (at 284.48 124.46 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d0d546cb-e2af-5754-bffb-c050325791b7") (property "Reference" "U11" (at 284.48 116.05 0) (effects (font (size 1 1)))) (property "Value" "TPS3808G33DBVR" (at 284.48 118.25 0) (effects (font (size 1 1)))) (property "Footprint" "H723:SOT-23-6" (at 284.48 124.46 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3808.pdf" (at 284.48 124.46 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "1584c087-a22f-5c1c-83e8-f167ab4b7e36")) (pin "2" (uuid "69c6eae0-0563-548b-9369-6cf9a25e509b")) (pin "3" (uuid "bee3a69f-d8d2-5bac-be40-70bac45233fe")) (pin "4" (uuid "62d2b19c-cda2-5627-b09c-b516c2364f96")) (pin "5" (uuid "df8e0e4e-d400-5350-9770-9a3c67d10a49")) (pin "6" (uuid "46e60959-8d0e-57c0-b33e-076726ae8da2")) (instances (project "CTRL" (path "/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022" (reference "U11") (unit 1)))))
-  (wire (pts (xy 293.37 121.92) (xy 297.18 121.92)) (stroke (width 0) (type default)) (uuid "b31c2a4d-7a56-59dd-a3fa-f30c0bc9a27f"))
-  (global_label "NRST" (shape bidirectional) (at 297.18 121.92 0) (effects (font (size 1 1)) (justify left)) (uuid "fe6c124d-9ac7-59dd-9391-3b2a749cb518"))
-  (wire (pts (xy 293.37 124.46) (xy 297.18 124.46)) (stroke (width 0) (type default)) (uuid "4a70099c-88b8-566b-b280-c364dc64cfbb"))
-  (global_label "GND" (shape bidirectional) (at 297.18 124.46 0) (effects (font (size 1 1)) (justify left)) (uuid "4b4d5775-b428-55b4-b122-85c695fb849b"))
-  (wire (pts (xy 275.59 121.92) (xy 271.78 121.92)) (stroke (width 0) (type default)) (uuid "49324915-68ba-501f-b2b0-cc5574ec2358"))
-  (global_label "+3V3" (shape bidirectional) (at 271.78 121.92 180) (effects (font (size 1 1)) (justify right)) (uuid "4c7c7cf1-17d1-593e-af9a-2b7d6d747ec5"))
-  (no_connect (at 293.37 127.0) (uuid "50e9680c-bf44-5adf-8155-1dedc6e7f40c"))
-  (wire (pts (xy 275.59 124.46) (xy 271.78 124.46)) (stroke (width 0) (type default)) (uuid "cb33ae2a-aea7-5d31-9264-a541a0538ce8"))
-  (global_label "+3V3" (shape bidirectional) (at 271.78 124.46 180) (effects (font (size 1 1)) (justify right)) (uuid "ab1c05ca-3090-57f0-8c3f-a35d166aefd8"))
-  (wire (pts (xy 275.59 127.0) (xy 271.78 127.0)) (stroke (width 0) (type default)) (uuid "0bcb56ac-111b-5ddc-9165-20abb610c1ab"))
-  (global_label "+3V3" (shape bidirectional) (at 271.78 127.0 180) (effects (font (size 1 1)) (justify right)) (uuid "9c4d6036-58cc-585d-a3df-4f5a57d7192f"))
-  (symbol (lib_id "HW1:TPS3808GxxDBV") (at 345.44 124.46 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f8080556-e30b-55e1-867a-34934749e638") (property "Reference" "U12" (at 345.44 116.05 0) (effects (font (size 1 1)))) (property "Value" "TPS3808G50DBVR" (at 345.44 118.25 0) (effects (font (size 1 1)))) (property "Footprint" "H723:SOT-23-6" (at 345.44 124.46 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3808.pdf" (at 345.44 124.46 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "5fa9aeef-30a2-5dd4-b3bd-98b518cddaf2")) (pin "2" (uuid "dc51a7b5-e2ff-5a27-94a9-bb8caf49c513")) (pin "3" (uuid "6359636f-782f-55d5-b42b-eb5f8162cdbd")) (pin "4" (uuid "b85a6118-c80e-505f-8b47-8a13b0f3679c")) (pin "5" (uuid "eed62774-b899-5b66-b762-aa5c66d6ac8a")) (pin "6" (uuid "bda95f43-4652-5d89-84e0-98be0f67d7ae")) (instances (project "CTRL" (path "/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022" (reference "U12") (unit 1)))))
-  (wire (pts (xy 354.33 121.92) (xy 358.14 121.92)) (stroke (width 0) (type default)) (uuid "7d962703-e57c-517a-b86a-12514619a3bd"))
-  (global_label "NRST" (shape bidirectional) (at 358.14 121.92 0) (effects (font (size 1 1)) (justify left)) (uuid "888d3ea0-739f-51e6-9b2b-03f94313af4e"))
-  (wire (pts (xy 354.33 124.46) (xy 358.14 124.46)) (stroke (width 0) (type default)) (uuid "db09eae7-8c29-5aaf-8504-c01d5389f833"))
-  (global_label "GND" (shape bidirectional) (at 358.14 124.46 0) (effects (font (size 1 1)) (justify left)) (uuid "001ea5aa-4d93-5d84-aa4f-085211fcf471"))
-  (wire (pts (xy 336.55 121.92) (xy 332.74 121.92)) (stroke (width 0) (type default)) (uuid "b1bc5ebd-4afe-5c8e-8cd0-a858e84404f9"))
-  (global_label "+3V3" (shape bidirectional) (at 332.74 121.92 180) (effects (font (size 1 1)) (justify right)) (uuid "c30c9d95-75fd-5f5f-8fd9-43ec93606abf"))
-  (no_connect (at 354.33 127.0) (uuid "883a58ba-037d-5af0-bf15-0216ddebc902"))
-  (wire (pts (xy 336.55 124.46) (xy 332.74 124.46)) (stroke (width 0) (type default)) (uuid "9f996043-b761-568c-98d2-3d1524c52829"))
-  (global_label "+5V" (shape bidirectional) (at 332.74 124.46 180) (effects (font (size 1 1)) (justify right)) (uuid "602ff4ee-8436-5494-9443-c00dca230e17"))
-  (wire (pts (xy 336.55 127.0) (xy 332.74 127.0)) (stroke (width 0) (type default)) (uuid "8d7b968f-fdcd-5680-9389-10d0f5f72e71"))
-  (global_label "+3V3" (shape bidirectional) (at 332.74 127.0 180) (effects (font (size 1 1)) (justify right)) (uuid "4054aba8-616c-52e1-b087-defedcbabd51"))
+  (symbol (lib_id "Power_Supervisor:TPS3808DBV") (at 284.48 124.46 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d0d546cb-e2af-5754-bffb-c050325791b7") (property "Reference" "U11" (at 284.48 116.05 0) (effects (font (size 1 1)))) (property "Value" "TPS3808G33DBVR" (at 284.48 118.25 0) (effects (font (size 1 1)))) (property "Footprint" "H723:SOT-23-6" (at 284.48 124.46 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3808.pdf" (at 284.48 124.46 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "1584c087-a22f-5c1c-83e8-f167ab4b7e36")) (pin "2" (uuid "69c6eae0-0563-548b-9369-6cf9a25e509b")) (pin "3" (uuid "bee3a69f-d8d2-5bac-be40-70bac45233fe")) (pin "4" (uuid "62d2b19c-cda2-5627-b09c-b516c2364f96")) (pin "5" (uuid "df8e0e4e-d400-5350-9770-9a3c67d10a49")) (pin "6" (uuid "46e60959-8d0e-57c0-b33e-076726ae8da2")) (instances (project "CTRL" (path "/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022" (reference "U11") (unit 1)))))
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  (symbol (lib_id "Power_Supervisor:TPS3808DBV") (at 345.44 124.46 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f8080556-e30b-55e1-867a-34934749e638") (property "Reference" "U12" (at 345.44 116.05 0) (effects (font (size 1 1)))) (property "Value" "TPS3808G50DBVR" (at 345.44 118.25 0) (effects (font (size 1 1)))) (property "Footprint" "H723:SOT-23-6" (at 345.44 124.46 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3808.pdf" (at 345.44 124.46 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "5fa9aeef-30a2-5dd4-b3bd-98b518cddaf2")) (pin "2" (uuid "dc51a7b5-e2ff-5a27-94a9-bb8caf49c513")) (pin "3" (uuid "6359636f-782f-55d5-b42b-eb5f8162cdbd")) (pin "4" (uuid "b85a6118-c80e-505f-8b47-8a13b0f3679c")) (pin "5" (uuid "eed62774-b899-5b66-b762-aa5c66d6ac8a")) (pin "6" (uuid "bda95f43-4652-5d89-84e0-98be0f67d7ae")) (instances (project "CTRL" (path "/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022" (reference "U12") (unit 1)))))
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   (symbol (lib_id "HW1:Series_or_pull_resistor") (at 284.48 143.51 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0324a4e9-c647-5361-9703-36815b2fe3b9") (property "Reference" "R112" (at 284.48 137.64 0) (effects (font (size 1 1)))) (property "Value" "10k NRST pull-up" (at 284.48 139.84 0) (effects (font (size 1 1)))) (property "Footprint" "H723:R_0603_1608Metric" (at 284.48 143.51 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "db80b16b-7303-5711-8aa7-aadbc6456b52")) (pin "2" (uuid "af3ae8d7-a422-5516-a4d6-5550649274fe")) (instances (project "CTRL" (path "/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022" (reference "R112") (unit 1)))))
   (wire (pts (xy 275.59 143.51) (xy 271.78 143.51)) (stroke (width 0) (type default)) (uuid "c50bc62b-7388-56c5-86f6-0af519cb2241"))
   (global_label "+3V3" (shape bidirectional) (at 271.78 143.51 180) (effects (font (size 1 1)) (justify right)) (uuid "1b6dc7ed-494a-58d0-8fe2-ee736dd91977"))
@@ -204,17 +579,17 @@
   (global_label "MCU_HEARTBEAT" (shape bidirectional) (at 332.74 143.51 180) (effects (font (size 1 1)) (justify right)) (uuid "1ff40e02-449a-515a-abf5-99f5049a064f"))
   (wire (pts (xy 354.33 143.51) (xy 358.14 143.51)) (stroke (width 0) (type default)) (uuid "dca44478-6c6a-5d69-9cf9-6611945017d6"))
   (global_label "GND" (shape bidirectional) (at 358.14 143.51 0) (effects (font (size 1 1)) (justify left)) (uuid "62ab520b-33d4-51ee-b6b0-78d011cf0323"))
-  (symbol (lib_id "HW1:SN74LVC1G08DBV") (at 284.48 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0cd39279-b820-5955-8a82-078a7255335d") (property "Reference" "U13" (at 284.48 156.69 0) (effects (font (size 1 1)))) (property "Value" "SN74LVC1G08DBVR" (at 284.48 158.89 0) (effects (font (size 1 1)))) (property "Footprint" "H723:SOT-23-5" (at 284.48 165.1 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf" (at 284.48 165.1 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "a576faa3-b32f-5386-b56f-e84e094c3791")) (pin "2" (uuid "c016ad57-3be5-548c-aecb-750be05a108a")) (pin "3" (uuid "70b52239-d2cc-53bb-89eb-767eb5334ec7")) (pin "4" (uuid "ccff005c-af64-5bc7-ad15-003db39d1b35")) (pin "5" (uuid "91d17171-1da2-5b24-8a04-ebf67261f856")) (instances (project "CTRL" (path "/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022" (reference "U13") (unit 1)))))
-  (wire (pts (xy 275.59 162.56) (xy 271.78 162.56)) (stroke (width 0) (type default)) (uuid "23896877-e1ab-5108-aed2-1223458fe062"))
-  (global_label "NRST" (shape bidirectional) (at 271.78 162.56 180) (effects (font (size 1 1)) (justify right)) (uuid "9365434f-8208-5cfc-b5b2-c26100dcbb27"))
-  (wire (pts (xy 275.59 165.1) (xy 271.78 165.1)) (stroke (width 0) (type default)) (uuid "27a52b63-1547-593c-bb44-9c58975c6ac6"))
-  (global_label "MCU_HEARTBEAT" (shape bidirectional) (at 271.78 165.1 180) (effects (font (size 1 1)) (justify right)) (uuid "092f832c-5d64-518f-86fc-37e2cb30a0ca"))
-  (wire (pts (xy 293.37 163.83) (xy 297.18 163.83)) (stroke (width 0) (type default)) (uuid "b0ffa084-29a1-5c27-974a-da49a85af36e"))
-  (global_label "GND" (shape bidirectional) (at 297.18 163.83 0) (effects (font (size 1 1)) (justify left)) (uuid "725dd5ba-b15e-5e55-b95a-3709f8133eef"))
-  (wire (pts (xy 293.37 166.37) (xy 297.18 166.37)) (stroke (width 0) (type default)) (uuid "b9f1c901-613b-55e7-a8d6-f46fa45a2261"))
-  (global_label "WDT_PERMIT_HEARTBEAT" (shape bidirectional) (at 297.18 166.37 0) (effects (font (size 1 1)) (justify left)) (uuid "e67014ca-ee0a-5490-a5c4-789736da4e19"))
-  (wire (pts (xy 275.59 167.64) (xy 271.78 167.64)) (stroke (width 0) (type default)) (uuid "381fc394-e3b7-57d5-ac8c-aa950731c7e4"))
-  (global_label "+3V3" (shape bidirectional) (at 271.78 167.64 180) (effects (font (size 1 1)) (justify right)) (uuid "09506083-05c8-51e7-8c7b-4ce0b016305c"))
+  (symbol (lib_id "74xGxx:74LVC1G08") (at 284.48 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0cd39279-b820-5955-8a82-078a7255335d") (property "Reference" "U13" (at 292.1 160.02 0) (effects (font (size 1 1)))) (property "Value" "SN74LVC1G08DBVR" (at 292.1 162.56 0) (effects (font (size 1 1)))) (property "Footprint" "H723:SOT-23-5" (at 284.48 165.1 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf" (at 284.48 165.1 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "a576faa3-b32f-5386-b56f-e84e094c3791")) (pin "2" (uuid "c016ad57-3be5-548c-aecb-750be05a108a")) (pin "3" (uuid "70b52239-d2cc-53bb-89eb-767eb5334ec7")) (pin "4" (uuid "ccff005c-af64-5bc7-ad15-003db39d1b35")) (pin "5" (uuid "91d17171-1da2-5b24-8a04-ebf67261f856")) (instances (project "CTRL" (path "/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022" (reference "U13") (unit 1)))))
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   (symbol (lib_id "HW1:Series_or_pull_resistor") (at 345.44 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7f18e72d-3052-598c-824c-d3e64580edb3") (property "Reference" "R120" (at 345.44 159.23 0) (effects (font (size 1 1)))) (property "Value" "10k watchdog out pull-down" (at 345.44 161.43 0) (effects (font (size 1 1)))) (property "Footprint" "H723:R_0603_1608Metric" (at 345.44 165.1 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "fda285b3-c722-5019-a01e-865668a38675")) (pin "2" (uuid "f3642dde-6e57-5566-91c1-b44451940f1d")) (instances (project "CTRL" (path "/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/7c6ff6d2-3f52-5118-a32f-25cb793eb022" (reference "R120") (unit 1)))))
   (wire (pts (xy 336.55 165.1) (xy 332.74 165.1)) (stroke (width 0) (type default)) (uuid "4e5b48aa-2cd9-5688-98fe-4e26ec270f17"))
   (global_label "WDT_PERMIT_HEARTBEAT" (shape bidirectional) (at 332.74 165.1 180) (effects (font (size 1 1)) (justify right)) (uuid "2c381336-1926-5f06-878e-80a734e91b35"))
@@ -277,4 +652,37 @@
   (wire (pts (xy 341.63 262.89) (xy 337.82 262.89)) (stroke (width 0) (type default)) (uuid "999c0993-5a03-5459-9ae2-69becbac9a32"))
   (global_label "GND" (shape bidirectional) (at 337.82 262.89 180) (effects (font (size 1 1)) (justify right)) (uuid "98b9ed7d-e00e-5530-b6a8-f3c9f934680e"))
   (text "U12 senses 5 V and is supplied by 3.3 V, so loss of 5 V asserts reset while VDD remains valid." (at 241 226 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "5ccca6c1-0b72-55d6-a13e-1151cfbc09ee"))
+
+  (wire (pts (xy 274.32 124.46) (xy 269.24 124.46)) (stroke (width 0) (type default)) (uuid "49324915-68ba-501f-b2b0-cc5574ec2358"))
+  (global_label "+3V3" (shape bidirectional) (at 269.24 124.46 180) (effects (font (size 1 1)) (justify right)) (uuid "4c7c7cf1-17d1-593e-af9a-2b7d6d747ec5"))
+  (wire (pts (xy 274.32 121.92) (xy 269.24 121.92)) (stroke (width 0) (type default)) (uuid "cb33ae2a-aea7-5d31-9264-a541a0538ce8"))
+  (global_label "+3V3" (shape bidirectional) (at 269.24 121.92 180) (effects (font (size 1 1)) (justify right)) (uuid "ab1c05ca-3090-57f0-8c3f-a35d166aefd8"))
+  (wire (pts (xy 284.48 116.84) (xy 284.48 113.03)) (stroke (width 0) (type default)) (uuid "0bcb56ac-111b-5ddc-9165-20abb610c1ab"))
+  (global_label "+3V3" (shape bidirectional) (at 284.48 113.03 90) (effects (font (size 1 1)) (justify left)) (uuid "9c4d6036-58cc-585d-a3df-4f5a57d7192f"))
+  (wire (pts (xy 294.64 124.46) (xy 299.72 124.46)) (stroke (width 0) (type default)) (uuid "b31c2a4d-7a56-59dd-a3fa-f30c0bc9a27f"))
+  (global_label "NRST" (shape bidirectional) (at 299.72 124.46 0) (effects (font (size 1 1)) (justify left)) (uuid "fe6c124d-9ac7-59dd-9391-3b2a749cb518"))
+  (wire (pts (xy 284.48 132.08) (xy 284.48 135.89)) (stroke (width 0) (type default)) (uuid "4a70099c-88b8-566b-b280-c364dc64cfbb"))
+  (global_label "GND" (shape bidirectional) (at 284.48 135.89 270) (effects (font (size 1 1)) (justify right)) (uuid "4b4d5775-b428-55b4-b122-85c695fb849b"))
+  (no_connect (at 274.32 127) (uuid "50e9680c-bf44-5adf-8155-1dedc6e7f40c"))
+  (wire (pts (xy 335.28 124.46) (xy 330.2 124.46)) (stroke (width 0) (type default)) (uuid "b1bc5ebd-4afe-5c8e-8cd0-a858e84404f9"))
+  (global_label "+3V3" (shape bidirectional) (at 330.2 124.46 180) (effects (font (size 1 1)) (justify right)) (uuid "c30c9d95-75fd-5f5f-8fd9-43ec93606abf"))
+  (wire (pts (xy 335.28 121.92) (xy 330.2 121.92)) (stroke (width 0) (type default)) (uuid "9f996043-b761-568c-98d2-3d1524c52829"))
+  (global_label "+5V" (shape bidirectional) (at 330.2 121.92 180) (effects (font (size 1 1)) (justify right)) (uuid "602ff4ee-8436-5494-9443-c00dca230e17"))
+  (wire (pts (xy 345.44 116.84) (xy 345.44 113.03)) (stroke (width 0) (type default)) (uuid "8d7b968f-fdcd-5680-9389-10d0f5f72e71"))
+  (global_label "+3V3" (shape bidirectional) (at 345.44 113.03 90) (effects (font (size 1 1)) (justify left)) (uuid "4054aba8-616c-52e1-b087-defedcbabd51"))
+  (wire (pts (xy 355.6 124.46) (xy 360.68 124.46)) (stroke (width 0) (type default)) (uuid "7d962703-e57c-517a-b86a-12514619a3bd"))
+  (global_label "NRST" (shape bidirectional) (at 360.68 124.46 0) (effects (font (size 1 1)) (justify left)) (uuid "888d3ea0-739f-51e6-9b2b-03f94313af4e"))
+  (wire (pts (xy 345.44 132.08) (xy 345.44 135.89)) (stroke (width 0) (type default)) (uuid "db09eae7-8c29-5aaf-8504-c01d5389f833"))
+  (global_label "GND" (shape bidirectional) (at 345.44 135.89 270) (effects (font (size 1 1)) (justify right)) (uuid "001ea5aa-4d93-5d84-aa4f-085211fcf471"))
+  (no_connect (at 335.28 127) (uuid "883a58ba-037d-5af0-bf15-0216ddebc902"))
+  (wire (pts (xy 269.24 162.56) (xy 264.16 162.56)) (stroke (width 0) (type default)) (uuid "23896877-e1ab-5108-aed2-1223458fe062"))
+  (global_label "NRST" (shape bidirectional) (at 264.16 162.56 180) (effects (font (size 1 1)) (justify right)) (uuid "9365434f-8208-5cfc-b5b2-c26100dcbb27"))
+  (wire (pts (xy 269.24 167.64) (xy 264.16 167.64)) (stroke (width 0) (type default)) (uuid "27a52b63-1547-593c-bb44-9c58975c6ac6"))
+  (global_label "MCU_HEARTBEAT" (shape bidirectional) (at 264.16 167.64 180) (effects (font (size 1 1)) (justify right)) (uuid "092f832c-5d64-518f-86fc-37e2cb30a0ca"))
+  (wire (pts (xy 284.48 154.94) (xy 284.48 151.13)) (stroke (width 0) (type default)) (uuid "381fc394-e3b7-57d5-ac8c-aa950731c7e4"))
+  (global_label "+3V3" (shape bidirectional) (at 284.48 151.13 90) (effects (font (size 1 1)) (justify left)) (uuid "09506083-05c8-51e7-8c7b-4ce0b016305c"))
+  (wire (pts (xy 284.48 175.26) (xy 284.48 179.07)) (stroke (width 0) (type default)) (uuid "b0ffa084-29a1-5c27-974a-da49a85af36e"))
+  (global_label "GND" (shape bidirectional) (at 284.48 179.07 270) (effects (font (size 1 1)) (justify right)) (uuid "725dd5ba-b15e-5e55-b95a-3709f8133eef"))
+  (wire (pts (xy 297.18 165.1) (xy 302.26 165.1)) (stroke (width 0) (type default)) (uuid "b9f1c901-613b-55e7-a8d6-f46fa45a2261"))
+  (global_label "WDT_PERMIT_HEARTBEAT" (shape bidirectional) (at 302.26 165.1 0) (effects (font (size 1 1)) (justify left)) (uuid "e67014ca-ee0a-5490-a5c4-789736da4e19"))
 )

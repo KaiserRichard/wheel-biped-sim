@@ -496,7 +496,7 @@
         (pin passive line
           (at -15.24 2.54 0)
           (length 5.08)
-          (name "CANH"
+          (name "K1"
             (effects
               (font
                 (size 1.0 1.0)
@@ -514,7 +514,7 @@
         (pin passive line
           (at -15.24 0 0)
           (length 5.08)
-          (name "CANL"
+          (name "K2"
             (effects
               (font
                 (size 1.0 1.0)
@@ -532,7 +532,7 @@
         (pin passive line
           (at -15.24 -2.54 0)
           (length 5.08)
-          (name "GND"
+          (name "CC"
             (effects
               (font
                 (size 1.0 1.0)
@@ -3740,4 +3740,6 @@
       )
     )
   )
+
+  (text "J5-J7: 1 CAN_H, 2 CAN_L, 3 GND, 4 +5 V" (at 177.800 54.610 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "99f56ef0-9982-5e03-a6f0-31df67881a13"))
 )

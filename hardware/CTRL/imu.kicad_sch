@@ -4,350 +4,385 @@
   (uuid "83910dd9-7b31-43d3-a6a5-d0c1184dcb44")
   (paper "A3")
   (title_block
-    (title "CTRL rev4 / imu")
+    (title "CTRL rev4 / IMU sensor")
     (date "2026-11-18")
     (rev "4")
     (company "Design-only learning exercise")
-    (comment 1 "IMU sensor connected via dedicated SPI2 bus (10 MHz max)")
-    (comment 2 "Independent Chip Selects: ACC_CS (PC0), GYRO_CS (PC3)")
-    (comment 3 "Hardware EXTI Interrupts: ACC_INT (PE10), GYRO_INT (PE12)")
+    (comment 1 "IMU sensor connected via dedicated SPI4 bus (10 MHz max)")
+    (comment 2 "Independent Chip Selects: ACC_CS (PE3), GYRO_CS (PE4)")
+    (comment 3 "Hardware EXTI Interrupts: ACC_INT (PE10), GYRO_INT (PE11)")
     (comment 4 "Central PCB placement with thermal isolation relief slots")
   )
   (lib_symbols
-    (symbol "H723:IMU_Sensor"
-      (pin_names
-        (offset 0.8)
-      )
-      (in_bom yes)
-      (on_board yes)
-      (property "Reference" "U"
-        (at 0 12.7 0)
-        (effects
-          (font
-            (size 1.27 1.27)
-          )
-        )
-      )
-      (property "Value" "IMU sensor"
-        (at 0 10.16 0)
-        (effects
-          (font
-            (size 1.0 1.0)
-          )
-        )
-      )
-      (property "Footprint" "H723:IMU_sensor_LGA16"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27)
-          ) hide
-        )
-      )
-      (symbol "IMU_Sensor_0_1"
-        (rectangle
-          (start -10.16 11.43)
-          (end 10.16 -11.43)
-          (stroke
-            (width 0.254)
-            (type default)
-          )
-          (fill
-            (type background)
-          )
-        )
-      )
-      (symbol "IMU_Sensor_1_1"
-        (pin power_in line
-          (at -15.24 8.89 0)
-          (length 5.08)
-          (name "VDD"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "3"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin power_in line
-          (at -15.24 6.35 0)
-          (length 5.08)
-          (name "VDDIO"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "11"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin input line
-          (at -15.24 3.81 0)
-          (length 5.08)
-          (name "PS"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "7"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin input line
-          (at -15.24 1.27 0)
-          (length 5.08)
-          (name "CSB1_ACC"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "14"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin input line
-          (at -15.24 -1.27 0)
-          (length 5.08)
-          (name "CSB2_GYRO"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "5"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin output line
-          (at -15.24 -3.81 0)
-          (length 5.08)
-          (name "INT3_GYRO"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "12"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin power_in line
-          (at -15.24 -6.35 0)
-          (length 5.08)
-          (name "GNDA"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "4"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin power_in line
-          (at -15.24 -8.89 0)
-          (length 5.08)
-          (name "GNDIO"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "6"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin input line
-          (at 15.24 8.89 180)
-          (length 5.08)
-          (name "SCK"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "8"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin input line
-          (at 15.24 6.35 180)
-          (length 5.08)
-          (name "SDI_MOSI"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "9"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin tri_state line
-          (at 15.24 3.81 180)
-          (length 5.08)
-          (name "SDO1_ACC"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "15"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin tri_state line
-          (at 15.24 1.27 180)
-          (length 5.08)
-          (name "SDO2_GYRO"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "10"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin output line
-          (at 15.24 -1.27 180)
-          (length 5.08)
-          (name "INT2_ACC"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "1"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 15.24 -3.81 180)
-          (length 5.08)
-          (name "INT4_GYRO"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "13"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 15.24 -6.35 180)
-          (length 5.08)
-          (name "NC_GND"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "2"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 15.24 -8.89 180)
-          (length 5.08)
-          (name "INT1_ACC"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "16"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-      )
-    )
+    (symbol "WBR:IMU_sensor"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -8.89 13.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IMU sensor"
+			(at 8.89 13.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "WBR_Footprints:IMU_sensor_LGA16"
+			(at -16.51 -1.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at -16.51 -1.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "IMU sensor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "inertial-measurement-unit IMU"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "IMU_sensor_LGA16"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "IMU_sensor_1_1"
+			(rectangle
+				(start -10.16 12.7)
+				(end 10.16 -12.7)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "~{CSB1}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 5.08 0)
+				(length 2.54)
+				(name "~{CSB2}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "SCK/SCL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "SDI/SDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "SDO1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "SDO2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "PS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 15.24 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -15.24 90)
+				(length 2.54)
+				(hide yes)
+				(name "GNDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -15.24 90)
+				(length 2.54)
+				(name "GNDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 15.24 270)
+				(length 2.54)
+				(name "VDDIO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -15.24 90)
+				(length 2.54)
+				(name "GNDIO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 7.62 180)
+				(length 2.54)
+				(name "INT1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 2.54 180)
+				(length 2.54)
+				(name "INT2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 -2.54 180)
+				(length 2.54)
+				(name "INT3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 -7.62 180)
+				(length 2.54)
+				(name "INT4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
     (symbol "H723:C_std"
       (pin_names
         (offset 0.8)
@@ -613,7 +648,7 @@
       )
     )
   )
-  (text "IMU SENSOR (IMU sensor) - DEDICATED SPI4 BUS"
+  (text "IMU sensor - dedicated SPI4 bus"
     (at 20 20 0)
     (effects
       (font
@@ -624,7 +659,7 @@
     (uuid "83910dd9-7b31-43d3-a6a5-e00000000001")
   )
   (symbol
-    (lib_id "H723:IMU_Sensor")
+    (lib_id "WBR:IMU_sensor")
     (at 69.85 59.69 0)
     (unit 1)
     (in_bom yes)
@@ -632,7 +667,7 @@
     (dnp no)
     (uuid "83910dd9-7b31-43d3-a6a5-e10000000001")
     (property "Reference" "U8"
-      (at 69.85 44.69 0)
+      (at 78.74 48.26 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -640,14 +675,14 @@
       )
     )
     (property "Value" "IMU sensor"
-      (at 69.85 47.23 0)
+      (at 78.74 50.8 0)
       (effects
         (font
           (size 1.0 1.0)
         )
       )
     )
-    (property "Footprint" "H723:IMU_sensor_LGA16"
+    (property "Footprint" "WBR_Footprints:IMU_sensor_LGA16"
       (at 69.85 59.69 0)
       (effects
         (font
@@ -655,7 +690,24 @@
         ) hide
       )
     )
-  )
+  
+    (pin "1" (uuid "87f7550d-28f4-5fb7-9cb6-1273b1d58524"))
+    (pin "2" (uuid "a1e623c1-38e0-5b6d-a980-c03dc8a0d55e"))
+    (pin "3" (uuid "e715ce4d-b987-5d83-8585-6b36b7c38ba9"))
+    (pin "4" (uuid "ea482dc3-4d37-5036-ba96-0bfe7db28497"))
+    (pin "5" (uuid "55b200b1-6632-5f5a-a86b-b3f0afcf10e9"))
+    (pin "6" (uuid "6bd93f88-ec8a-53e6-a6d6-5012d118445b"))
+    (pin "7" (uuid "5a5d54fc-2814-5cf1-a29b-0c4c66727662"))
+    (pin "8" (uuid "3dc006e9-ff12-5124-a1d1-c47e35b668be"))
+    (pin "9" (uuid "69ee9313-2e09-5e4e-9674-e286346c649f"))
+    (pin "10" (uuid "2400878e-434f-4964-a0c9-885480970971"))
+    (pin "11" (uuid "d952971a-2819-590e-a23a-22ad9c774642"))
+    (pin "12" (uuid "2802d8e1-d671-52e4-8d45-97ea5fce6c10"))
+    (pin "13" (uuid "ede225ef-b699-5c95-b7c1-fefc1bcaf22d"))
+    (pin "14" (uuid "3dca670b-fb50-5df1-b642-444e2e2f870f"))
+    (pin "15" (uuid "2c55e435-2630-41bf-92bb-5fba382d06f7"))
+    (pin "16" (uuid "0b3e28c6-9bbb-58b8-ba6e-bf07adb57f7c"))
+    )
   (text "DECOUPLING & CHIP-SELECT PULL-UPS"
     (at 20 110 0)
     (effects
@@ -831,7 +883,7 @@
     )
     (uuid "5d584d63-73d2-49c1-be71-0f9bbc1e42f0")
   )
-  (text "OPTIONAL IMU TEMPERATURE STABILIZATION HEATER (DNP / UNPOPULATED)"
+  (text "Optional IMU sensor temperature stabilization heater (DNP)"
     (at 20 170 0)
     (effects
       (font
@@ -973,434 +1025,36 @@
     )
     (uuid "60aa77a0-e0e8-4d53-9909-dcd42fdc53e5")
   )
-  (wire
-    (pts
-      (xy 54.61 50.8)
-      (xy 52.07 50.8)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "6941e8fc-ba50-44f8-bebc-4ce481ba65ac")
-  )
-  (global_label "+3V3"
-    (shape bidirectional)
-    (at 52.07 50.8 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "4e80185f-e9ab-44e9-a46e-91a072aa9126")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 52.07 50.8 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 54.61 53.34)
-      (xy 52.07 53.34)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "c011105d-a7fe-4574-812b-ad765a3e90b2")
-  )
-  (global_label "+3V3"
-    (shape bidirectional)
-    (at 52.07 53.34 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "c2cc2b36-7779-4e28-aa9b-58333c225c0c")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 52.07 53.34 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 54.61 55.88)
-      (xy 52.07 55.88)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "f3c3f54c-76c0-434e-bf5c-cc2ead155b74")
-  )
-  (global_label "GND"
-    (shape bidirectional)
-    (at 52.07 55.88 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "860a759b-0b83-4a7b-a824-05a064eb28f2")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 52.07 55.88 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 54.61 58.42)
-      (xy 52.07 58.42)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "3e673742-94b3-49e1-aada-61ac422b592e")
-  )
-  (global_label "ACC_CS"
-    (shape bidirectional)
-    (at 52.07 58.42 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "b49a5143-a15a-4142-9cef-d8604105832b")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 52.07 58.42 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 54.61 60.96)
-      (xy 52.07 60.96)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "cc69aaef-f993-4e1e-bbd6-8a2470c15348")
-  )
-  (global_label "GYRO_CS"
-    (shape bidirectional)
-    (at 52.07 60.96 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "9bea720e-f73c-48a4-828e-74be87a6788c")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 52.07 60.96 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 54.61 63.5)
-      (xy 52.07 63.5)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "1d57078c-33a2-4da1-a1ad-c61e0737432f")
-  )
-  (global_label "GYRO_INT"
-    (shape bidirectional)
-    (at 52.07 63.5 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "66653649-dbe8-49bf-86a5-2fe48fbe6029")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 52.07 63.5 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 54.61 66.04)
-      (xy 52.07 66.04)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "9ff3b522-1ced-4c40-b1a8-de713dd99791")
-  )
-  (global_label "GND"
-    (shape bidirectional)
-    (at 52.07 66.04 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "e25ad394-765a-449a-bcc7-5c9de124249b")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 52.07 66.04 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 54.61 68.58)
-      (xy 52.07 68.58)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "5d1dbe75-3797-402d-a477-f3cbbcc11f3f")
-  )
-  (global_label "GND"
-    (shape bidirectional)
-    (at 52.07 68.58 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "bbbd3a6c-b914-4167-bc44-c7db2132850f")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 52.07 68.58 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 85.09 50.8)
-      (xy 87.63 50.8)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "caf49d99-8cda-49c8-ae80-0d62ca0fbe63")
-  )
-  (global_label "SPI4_SCK"
-    (shape bidirectional)
-    (at 87.63 50.8 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "57e850b4-d10b-4a47-a8b0-d0afc7ef8714")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 87.63 50.8 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 85.09 53.34)
-      (xy 87.63 53.34)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "5838fc6c-6906-41ee-ab85-41f446d8338f")
-  )
-  (global_label "SPI4_MOSI"
-    (shape bidirectional)
-    (at 87.63 53.34 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "2770ef08-eb43-4eee-8c4b-de626dfdae45")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 87.63 53.34 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 85.09 55.88)
-      (xy 87.63 55.88)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "2c725770-dede-4d40-839c-e811ad0f1639")
-  )
-  (global_label "SPI4_MISO"
-    (shape bidirectional)
-    (at 87.63 55.88 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "1759afde-244b-4543-88cd-77bcf53474af")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 87.63 55.88 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 85.09 58.42)
-      (xy 87.63 58.42)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "1e813e2a-77a5-4b66-85c0-e43b2004ffa4")
-  )
-  (global_label "SPI4_MISO"
-    (shape bidirectional)
-    (at 87.63 58.42 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "fbd03840-fe7d-429c-b90c-c8839e2778b6")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 87.63 58.42 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 85.09 60.96)
-      (xy 87.63 60.96)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "d4568aa4-6b86-4895-ac2d-ad93183f58d8")
-  )
-  (global_label "ACC_INT"
-    (shape bidirectional)
-    (at 87.63 60.96 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "752d56ac-a0d4-4e6f-93cf-e4f1db3fa783")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 87.63 60.96 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (no_connect
-    (at 85.09 63.5)
-    (uuid "518f92a9-6069-4e4a-a654-98e6a3945c03")
-  )
-  (wire
-    (pts
-      (xy 85.09 66.04)
-      (xy 87.63 66.04)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "02ec5aef-c041-4c1a-a4b5-49ee5949cac0")
-  )
-  (global_label "GND"
-    (shape bidirectional)
-    (at 87.63 66.04 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "de813c85-b346-4e2d-8f40-eacd2429bb4f")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 87.63 66.04 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (no_connect
-    (at 85.09 68.58)
-    (uuid "40fe1947-c73c-4deb-863e-d52af63333a2")
-  )
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   (wire
     (pts
       (xy 24.13 128.27)
@@ -1970,5 +1624,274 @@
         ) hide
       )
     )
+  )
+
+  (wire (pts (xy 67.31 44.45) (xy 67.31 40.64)) (stroke (width 0) (type default)) (uuid "6941e8fc-ba50-44f8-bebc-4ce481ba65ac"))
+  (global_label "+3V3"
+    (shape bidirectional)
+    (at 67.31 40.64 90)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify left)
+    )
+    (uuid "4e80185f-e9ab-44e9-a46e-91a072aa9126")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 50.8 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 72.39 44.45) (xy 72.39 36.83)) (stroke (width 0) (type default)) (uuid "c011105d-a7fe-4574-812b-ad765a3e90b2"))
+  (global_label "+3V3"
+    (shape bidirectional)
+    (at 72.39 36.83 90)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify left)
+    )
+    (uuid "c2cc2b36-7779-4e28-aa9b-58333c225c0c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 53.34 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 57.15 69.85) (xy 52.07 69.85)) (stroke (width 0) (type default)) (uuid "f3c3f54c-76c0-434e-bf5c-cc2ead155b74"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 52.07 69.85 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "860a759b-0b83-4a7b-a824-05a064eb28f2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 55.88 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 57.15 52.07) (xy 52.07 52.07)) (stroke (width 0) (type default)) (uuid "3e673742-94b3-49e1-aada-61ac422b592e"))
+  (global_label "ACC_CS"
+    (shape bidirectional)
+    (at 52.07 52.07 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "b49a5143-a15a-4142-9cef-d8604105832b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 58.42 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 57.15 54.61) (xy 52.07 54.61)) (stroke (width 0) (type default)) (uuid "cc69aaef-f993-4e1e-bbd6-8a2470c15348"))
+  (global_label "GYRO_CS"
+    (shape bidirectional)
+    (at 52.07 54.61 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "9bea720e-f73c-48a4-828e-74be87a6788c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 60.96 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 82.55 62.23) (xy 87.63 62.23)) (stroke (width 0) (type default)) (uuid "1d57078c-33a2-4da1-a1ad-c61e0737432f"))
+  (global_label "GYRO_INT"
+    (shape bidirectional)
+    (at 87.63 62.23 0)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify left)
+    )
+    (uuid "66653649-dbe8-49bf-86a5-2fe48fbe6029")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 63.5 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 67.31 74.93) (xy 67.31 78.74)) (stroke (width 0) (type default)) (uuid "9ff3b522-1ced-4c40-b1a8-de713dd99791"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 67.31 78.74 270)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "e25ad394-765a-449a-bcc7-5c9de124249b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 66.04 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 72.39 74.93) (xy 72.39 82.55)) (stroke (width 0) (type default)) (uuid "5d1dbe75-3797-402d-a477-f3cbbcc11f3f"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 72.39 82.55 270)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "bbbd3a6c-b914-4167-bc44-c7db2132850f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 68.58 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 57.15 57.15) (xy 52.07 57.15)) (stroke (width 0) (type default)) (uuid "caf49d99-8cda-49c8-ae80-0d62ca0fbe63"))
+  (global_label "SPI4_SCK"
+    (shape bidirectional)
+    (at 52.07 57.15 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "57e850b4-d10b-4a47-a8b0-d0afc7ef8714")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 87.63 50.8 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 57.15 59.69) (xy 52.07 59.69)) (stroke (width 0) (type default)) (uuid "5838fc6c-6906-41ee-ab85-41f446d8338f"))
+  (global_label "SPI4_MOSI"
+    (shape bidirectional)
+    (at 52.07 59.69 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "2770ef08-eb43-4eee-8c4b-de626dfdae45")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 87.63 53.34 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 57.15 62.23) (xy 52.07 62.23)) (stroke (width 0) (type default)) (uuid "2c725770-dede-4d40-839c-e811ad0f1639"))
+  (global_label "SPI4_MISO"
+    (shape bidirectional)
+    (at 52.07 62.23 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "1759afde-244b-4543-88cd-77bcf53474af")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 87.63 55.88 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 57.15 64.77) (xy 52.07 64.77)) (stroke (width 0) (type default)) (uuid "1e813e2a-77a5-4b66-85c0-e43b2004ffa4"))
+  (global_label "SPI4_MISO"
+    (shape bidirectional)
+    (at 52.07 64.77 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "fbd03840-fe7d-429c-b90c-c8839e2778b6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 87.63 58.42 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 82.55 57.15) (xy 87.63 57.15)) (stroke (width 0) (type default)) (uuid "d4568aa4-6b86-4895-ac2d-ad93183f58d8"))
+  (global_label "ACC_INT"
+    (shape bidirectional)
+    (at 87.63 57.15 0)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify left)
+    )
+    (uuid "752d56ac-a0d4-4e6f-93cf-e4f1db3fa783")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 87.63 60.96 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (no_connect
+    (at 82.55 67.31)
+    (uuid "518f92a9-6069-4e4a-a654-98e6a3945c03")
+  )
+  (no_connect
+    (at 82.55 52.07)
+    (uuid "40fe1947-c73c-4deb-863e-d52af63333a2")
   )
 )

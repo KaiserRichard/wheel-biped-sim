@@ -278,196 +278,239 @@
         )
       )
     )
-    (symbol "H723:INA240"
-      (pin_names
-        (offset 0.8)
-      )
-      (in_bom yes)
-      (on_board yes)
-      (property "Reference" "U"
-        (at 0 10.16 0)
-        (effects
-          (font
-            (size 1.27 1.27)
-          )
-        )
-      )
-      (property "Value" "INA240A1"
-        (at 0 7.62 0)
-        (effects
-          (font
-            (size 1.0 1.0)
-          )
-        )
-      )
-      (property "Footprint" "H723:SOIC-8_3.9x4.9mm_P1.27mm"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27)
-          ) hide
-        )
-      )
-      (symbol "INA240_0_1"
-        (rectangle
-          (start -10.16 7.62)
-          (end 10.16 -7.62)
-          (stroke
-            (width 0.254)
-            (type default)
-          )
-          (fill
-            (type background)
-          )
-        )
-      )
-      (symbol "INA240_1_1"
-        (pin input line
-          (at -15.24 5.08 0)
-          (length 5.08)
-          (name "IN+"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "8"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin input line
-          (at -15.24 2.54 0)
-          (length 5.08)
-          (name "IN-"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "1"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin input line
-          (at -15.24 -2.54 0)
-          (length 5.08)
-          (name "REF1"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "7"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin input line
-          (at -15.24 -5.08 0)
-          (length 5.08)
-          (name "REF2"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "3"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin power_in line
-          (at 15.24 5.08 180)
-          (length 5.08)
-          (name "VS"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "6"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin output line
-          (at 15.24 2.54 180)
-          (length 5.08)
-          (name "OUT"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "5"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin power_in line
-          (at 15.24 -2.54 180)
-          (length 5.08)
-          (name "GND"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "2"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin no_connect line
-          (at 15.24 -5.08 180)
-          (length 5.08)
-          (name "NC"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "4"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-      )
-    )
+    (symbol "Amplifier_Current:INA240A1D"
+		(pin_names
+			(offset 0.127)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 3.81 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "INA240A1D"
+			(at 3.81 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 0 -16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ina240.pdf"
+			(at 3.81 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High- and Low-Side, Bidirectional, Zero-Drift, Current-Sense Amplifier With Enhanced PWM Rejection, 20V/V, SOIC-8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "current monitor shunt sensor bidirectional high low"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "INA240A1D_0_1"
+			(polyline
+				(pts
+					(xy 5.08 0) (xy -5.08 5.08) (xy -5.08 -5.08) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "INA240A1D_1_1"
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 7.62 270)
+				(length 3.81)
+				(name "V+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -7.62 90)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -7.62 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -7.62 90)
+				(length 5.08)
+				(name "REF2"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -7.62 90)
+				(length 6.35)
+				(name "REF1"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
     (symbol "H723:Conn_Estop"
       (pin_names
         (offset 0.8)
@@ -632,124 +675,312 @@
         )
       )
     )
-    (symbol "H723:PC817"
-      (pin_names
-        (offset 0.8)
-      )
-      (in_bom yes)
-      (on_board yes)
-      (property "Reference" "U"
-        (at 0 7.62 0)
-        (effects
-          (font
-            (size 1.27 1.27)
-          )
-        )
-      )
-      (property "Value" "PC817"
-        (at 0 5.08 0)
-        (effects
-          (font
-            (size 1.0 1.0)
-          )
-        )
-      )
-      (property "Footprint" "H723:SO-4_4.4x3.6mm_P2.54mm"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27)
-          ) hide
-        )
-      )
-      (symbol "PC817_0_1"
-        (rectangle
-          (start -10.16 5.08)
-          (end 10.16 -5.08)
-          (stroke
-            (width 0.254)
-            (type default)
-          )
-          (fill
-            (type background)
-          )
-        )
-      )
-      (symbol "PC817_1_1"
-        (pin passive line
-          (at -15.24 2.54 0)
-          (length 5.08)
-          (name "A"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "1"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at -15.24 -2.54 0)
-          (length 5.08)
-          (name "K"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "2"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 15.24 2.54 180)
-          (length 5.08)
-          (name "C"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "4"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 15.24 -2.54 180)
-          (length 5.08)
-          (name "E"
-            (effects
-              (font
-                (size 1.0 1.0)
-              )
-            )
-          )
-          (number "3"
-            (effects
-              (font
-                (size 1 1)
-              )
-            )
-          )
-        )
-      )
-    )
+    (symbol "Isolator:PC817"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -5.08 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PC817"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+			(at -5.08 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "NPN DC Optocoupler"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "DIP*W7.62mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PC817_0_1"
+			(rectangle
+				(start -5.08 3.81)
+				(end 5.08 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 -0.635)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 -0.635) (xy -1.905 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -0.635) (xy -2.54 -2.54) (xy -5.08 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -0.635) (xy -3.175 0.635) (xy -1.905 0.635) (xy -2.54 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 0.508) (xy 0.762 0.508) (xy 0.381 0.381) (xy 0.381 0.635) (xy 0.762 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 -0.508) (xy 0.762 -0.508) (xy 0.381 -0.635) (xy 0.381 -0.381) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.905) (xy 2.54 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0.635) (xy 4.445 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.048 -1.651) (xy 3.556 -1.143) (xy 4.064 -2.159) (xy 3.048 -1.651)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.445 2.54) (xy 5.08 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.445 -2.54) (xy 2.54 -0.635)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.445 -2.54) (xy 5.08 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "PC817_1_1"
+			(pin passive line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
   )
   (text "SECTION 1: PACK VOLTAGE SENSING (11:1 PRECISION DIVIDER TO PA3 PACK_V_SENSE)"
     (at 20 20 0)
@@ -1036,7 +1267,7 @@
     (uuid "45971d4f-80d7-42d3-9643-82a6e6add46f")
   )
   (symbol
-    (lib_id "H723:INA240")
+    (lib_id "Amplifier_Current:INA240A1D")
     (at 119.38 110.49 0)
     (unit 1)
     (in_bom yes)
@@ -1277,7 +1508,7 @@
     (uuid "f228882d-59bb-434f-9ae3-7601710d20c2")
   )
   (symbol
-    (lib_id "H723:PC817")
+    (lib_id "Isolator:PC817")
     (at 139.7 199.39 0)
     (unit 1)
     (in_bom yes)
@@ -1299,7 +1530,7 @@
         )
       )
     )
-    (property "Footprint" "H723:SO-4_4.4x3.6mm_P2.54mm"
+    (property "Footprint" "H723:DIP-4_W7.62mm_PC817_Gullwing"
       (at 139.7 199.39 0)
       (effects
         (font
@@ -1852,220 +2083,21 @@
       )
     )
   )
-  (wire
-    (pts
-      (xy 104.14 105.41)
-      (xy 101.6 105.41)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "834a9c2c-0050-4d50-badd-2961d193266d")
-  )
-  (global_label "INA_IN_P"
-    (shape bidirectional)
-    (at 101.6 105.41 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "beb818d9-7c04-4969-a804-36c87557d638")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 101.6 105.41 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 104.14 107.95)
-      (xy 101.6 107.95)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "de667b3d-68c3-439e-a07e-bcfa1954f541")
-  )
-  (global_label "INA_IN_N"
-    (shape bidirectional)
-    (at 101.6 107.95 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "ac5ee755-e16e-490f-95d6-3ffb4b4079be")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 101.6 107.95 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 104.14 113.03)
-      (xy 101.6 113.03)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "228d7033-0dc6-4f7a-a8c3-26f119f0bde7")
-  )
-  (global_label "GND"
-    (shape bidirectional)
-    (at 101.6 113.03 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "d888813d-a8cc-4e05-80cb-8fa457629387")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 101.6 113.03 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 104.14 115.57)
-      (xy 101.6 115.57)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "8199ab8a-e4ae-4bb2-bd45-1689eb6acc7b")
-  )
-  (global_label "GND"
-    (shape bidirectional)
-    (at 101.6 115.57 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "223f1dd6-50dc-4a69-aa61-13e623533fd1")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 101.6 115.57 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 134.62 105.41)
-      (xy 137.16 105.41)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "e5a86b28-4b9e-4b0e-9d38-85fa739add8e")
-  )
-  (global_label "+3V3"
-    (shape bidirectional)
-    (at 137.16 105.41 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "233b1f32-894a-4a0b-a80a-fd08f552b117")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 137.16 105.41 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 134.62 107.95)
-      (xy 137.16 107.95)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "8df647e2-4a05-49be-85eb-5e76f27ec650")
-  )
-  (global_label "INA_OUT"
-    (shape bidirectional)
-    (at 137.16 107.95 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "3567d9de-5ba1-47ff-b30a-0d3041c019c0")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 137.16 107.95 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 134.62 113.03)
-      (xy 137.16 113.03)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "91b96ad6-b967-49db-a3c9-52339bd19d50")
-  )
-  (global_label "GND"
-    (shape bidirectional)
-    (at 137.16 113.03 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "99f90f4a-bfb4-4b48-a9c0-464c92227737")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 137.16 113.03 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (no_connect
-    (at 134.62 115.57)
-    (uuid "76733cd5-74aa-4b4c-9dd4-ff670483568b")
-  )
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   (wire
     (pts
       (xy 154.94 109.22)
@@ -2426,126 +2458,14 @@
       )
     )
   )
-  (wire
-    (pts
-      (xy 124.46 196.85)
-      (xy 121.92 196.85)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "060ea879-aaa3-492c-848c-5cd6e38d8f40")
-  )
-  (global_label "OPTO_A"
-    (shape bidirectional)
-    (at 121.92 196.85 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "6b5a073f-5c92-4a02-b2d0-9ffba8f1577f")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 121.92 196.85 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 124.46 201.93)
-      (xy 121.92 201.93)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "f980fe46-6bce-4aac-81d9-62c4d36e826f")
-  )
-  (global_label "ESTOP_LOOP_NEG"
-    (shape bidirectional)
-    (at 121.92 201.93 180)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify right)
-    )
-    (uuid "7ca5804c-48be-4d13-aea4-aaaf039e9b71")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 121.92 201.93 180)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 154.94 196.85)
-      (xy 157.48 196.85)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "bfa2d1ae-669c-446a-9b24-853f74c8d59b")
-  )
-  (global_label "ESTOP_STATUS"
-    (shape bidirectional)
-    (at 157.48 196.85 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "6dc8b016-c4a8-44f3-a635-83153e34c5b9")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 157.48 196.85 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 154.94 201.93)
-      (xy 157.48 201.93)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "8570235a-8cf4-4192-8b8d-150228ced004")
-  )
-  (global_label "GND"
-    (shape bidirectional)
-    (at 157.48 201.93 0)
-    (effects
-      (font
-        (size 0.85 0.85)
-      )
-      (justify left)
-    )
-    (uuid "47d16cb1-8ac1-453d-b250-32e115f79d60")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 157.48 201.93 0)
-      (effects
-        (font
-          (size 1 1)
-        ) hide
-      )
-    )
-  )
+  
+  
+  
+  
+  
+  
+  
+  
   (wire
     (pts
       (xy 175.26 198.12)
@@ -2599,6 +2519,227 @@
     (uuid "fb084add-7476-4ceb-a516-c65d3de6c3cd")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 172.72 200.66 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+
+  (wire (pts (xy 111.76 107.95) (xy 106.68 107.95)) (stroke (width 0) (type default)) (uuid "834a9c2c-0050-4d50-badd-2961d193266d"))
+  (global_label "INA_IN_P"
+    (shape bidirectional)
+    (at 106.68 107.95 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "beb818d9-7c04-4969-a804-36c87557d638")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 101.6 105.41 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 111.76 113.03) (xy 106.68 113.03)) (stroke (width 0) (type default)) (uuid "de667b3d-68c3-439e-a07e-bcfa1954f541"))
+  (global_label "INA_IN_N"
+    (shape bidirectional)
+    (at 106.68 113.03 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "ac5ee755-e16e-490f-95d6-3ffb4b4079be")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 101.6 107.95 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 121.92 118.11) (xy 121.92 129.54)) (stroke (width 0) (type default)) (uuid "228d7033-0dc6-4f7a-a8c3-26f119f0bde7"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 121.92 129.54 270)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "d888813d-a8cc-4e05-80cb-8fa457629387")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 101.6 113.03 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 119.38 118.11) (xy 119.38 125.73)) (stroke (width 0) (type default)) (uuid "8199ab8a-e4ae-4bb2-bd45-1689eb6acc7b"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 119.38 125.73 270)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "223f1dd6-50dc-4a69-aa61-13e623533fd1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 101.6 115.57 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 116.84 102.87) (xy 116.84 99.06)) (stroke (width 0) (type default)) (uuid "e5a86b28-4b9e-4b0e-9d38-85fa739add8e"))
+  (global_label "+3V3"
+    (shape bidirectional)
+    (at 116.84 99.06 90)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify left)
+    )
+    (uuid "233b1f32-894a-4a0b-a80a-fd08f552b117")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 137.16 105.41 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 127 110.49) (xy 132.08 110.49)) (stroke (width 0) (type default)) (uuid "8df647e2-4a05-49be-85eb-5e76f27ec650"))
+  (global_label "INA_OUT"
+    (shape bidirectional)
+    (at 132.08 110.49 0)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify left)
+    )
+    (uuid "3567d9de-5ba1-47ff-b30a-0d3041c019c0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 137.16 107.95 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 116.84 118.11) (xy 116.84 121.92)) (stroke (width 0) (type default)) (uuid "91b96ad6-b967-49db-a3c9-52339bd19d50"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 116.84 121.92 270)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "99f90f4a-bfb4-4b48-a9c0-464c92227737")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 137.16 113.03 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 132.08 196.85) (xy 127 196.85)) (stroke (width 0) (type default)) (uuid "060ea879-aaa3-492c-848c-5cd6e38d8f40"))
+  (global_label "OPTO_A"
+    (shape bidirectional)
+    (at 127 196.85 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "6b5a073f-5c92-4a02-b2d0-9ffba8f1577f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 121.92 196.85 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 132.08 201.93) (xy 127 201.93)) (stroke (width 0) (type default)) (uuid "f980fe46-6bce-4aac-81d9-62c4d36e826f"))
+  (global_label "ESTOP_LOOP_NEG"
+    (shape bidirectional)
+    (at 127 201.93 180)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify right)
+    )
+    (uuid "7ca5804c-48be-4d13-aea4-aaaf039e9b71")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 121.92 201.93 180)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 147.32 196.85) (xy 152.4 196.85)) (stroke (width 0) (type default)) (uuid "bfa2d1ae-669c-446a-9b24-853f74c8d59b"))
+  (global_label "ESTOP_STATUS"
+    (shape bidirectional)
+    (at 152.4 196.85 0)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify left)
+    )
+    (uuid "6dc8b016-c4a8-44f3-a635-83153e34c5b9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 157.48 196.85 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire (pts (xy 147.32 201.93) (xy 152.4 201.93)) (stroke (width 0) (type default)) (uuid "8570235a-8cf4-4192-8b8d-150228ced004"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 152.4 201.93 0)
+    (effects
+      (font
+        (size 0.85 0.85)
+      )
+      (justify left)
+    )
+    (uuid "47d16cb1-8ac1-453d-b250-32e115f79d60")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 157.48 201.93 0)
       (effects
         (font
           (size 1 1)

@@ -101,6 +101,15 @@ STL_ALLOWLIST = {
 FORBIDDEN_DIRS = {".venv", "venv", ".env", ".aws", ".agents", ".co" + "dex", ".cl" + "aude", "__pycache__", ".pytest_cache"}
 # Only these reviewed PNG paths and exact bytes are accepted.
 PNG_ALLOWLIST = {
+    'media/hardware/CTRL-rev3/pcb-3d.png': 'd428c34cd175b329ba134aec7fb204d14fe73da9efdc0f681508784e33b25f96',
+    'media/hardware/CTRL-rev3/pcb-bottom.png': 'c6804906c57ab246bf794638447c4f3abb2e4c1b74c3f995f020dd3120b9cf58',
+    'media/hardware/CTRL-rev3/pcb-top.png': '8d825f6051e05354a34f88b077469487ccc21e80ea2c9a31178b4184426b6859',
+    'media/hardware/control-board-rev3/pcb-3d.png': 'c334c983e2bd8bd8e642ba8407461d5a358690a66fd1d111a3f8afbef295eae0',
+    'media/hardware/control-board-rev3/pcb-bottom.png': 'f0447b26056bc3987d729492b28818a99a65c3a7fa2b5de835ede245f222d6ab',
+    'media/hardware/control-board-rev3/pcb-top.png': '8496698e338fd12f6f3fa7e937f6a465016fdad757693c8b2665ebbd068b8d44',
+    'media/hardware/motor-power-board-rev3/pcb-3d.png': '0174826a74fd99230e5be04fa8d8bf97b2a9b207eb481bc4c80b568b1c0fad7d',
+    'media/hardware/motor-power-board-rev3/pcb-bottom.png': '015e810e4a51d391f1b359335bdd127c3c9948171c31dabf0b1f73afd0406303',
+    'media/hardware/motor-power-board-rev3/pcb-top.png': 'bfd006ce5270f85e4e5e86f090c082ce3543c882245dd830f192d8ab6f3b4d59',
     'media/hardware/AUX-rev3/pcb-3d.png': '4b5ed95a89a133915febff41c82d63a430f6d7de1efcabe140346b41e13385b7',
     'media/hardware/AUX-rev3/pcb-bottom.png': '20fb0514cda8f8332115d4b048e5f9018024a0d943a481fa53993967015c49f4',
     'media/hardware/AUX-rev3/pcb-top.png': '789ea6cb5212f6a317d2a89efb01acf825b18546587c836b6a646680ab44c40e',

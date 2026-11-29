@@ -8,7 +8,7 @@
     (company "Learning Design Exercise - Not Ordered / No Purchases")
     (comment 1 "Master Block Diagram & System Architecture")
     (comment 2 "Target: 6S Li-ion/LiPo Pack (18.0 - 25.2V), parts >= 40V")
-    (comment 3 "MCU: STM32H723VGT6 LQFP100 | 3x FDCAN | On-board IMU")
+    (comment 3 "MCU: STM32H723VGT6 LQFP100 | 3x FDCAN | On-board IMU sensor")
     (comment 4 "Credit: Tran Nguyen Binh (DM-jump reference)")
   )
   (lib_symbols)
@@ -41,7 +41,7 @@
     (property "Sheetname" "IMU" (at 25 88.5 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
     (property "Sheetfile" "imu.kicad_sch" (at 25 121.5 0) (effects (font (size 1.2 1.2)) (justify left top)))
   )
-  (text "Block 4: On-Board 6-Axis IMU Sensor (SPI2),\nDedicated Accel/Gyro CS, Dual EXTI, Board Center Placement, Thermal Relief" (at 27 97 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid "83910dd9-7b31-43d3-a6a5-a00000000006"))
+  (text "Block 4: On-Board 6-axis IMU sensor (SPI4),\nDedicated Accel/Gyro CS, Dual EXTI, Board Center Placement, Thermal Relief" (at 27 97 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid "83910dd9-7b31-43d3-a6a5-a00000000006"))
 
   (sheet (at 115 90) (size 75 30) (stroke (width 0.254) (type default)) (fill (color 0 0 0 0))
     (uuid "83910dd9-7b31-43d3-a6a5-d0c1184dcb55")

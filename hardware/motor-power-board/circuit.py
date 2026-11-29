@@ -1,4 +1,4 @@
-G='GND'
+﻿G='GND'
 C='CLAMP_GND'
 CTL='+5_CTL'
 
@@ -8,11 +8,11 @@ note('PK+ and motor busbars are external. All six branch returns terminate at th
 external('BT1','6S pack + BMS',boxpins(['PACK+','PACK-'],[2]),seq(['PACK_RAW',G]),desc='18.0–25.2 V; capacity and fault current TBD')
 ef('F1','Main fuse TBD','PACK_RAW','FUSED','>=60 V DC holder; first fuse at pack')
 ef('F2','Motor feeder fuse TBD','FUSED','MOTOR_FUSED','>=60 V DC; coordinated with branch and BMS')
-ef('F3','Logic fuse TBD','FUSED','LOGIC_TAP','Independent AUX supply branch')
+ef('F3','Logic fuse TBD','FUSED','LOGIC_TAP','Independent stop-logic supply branch')
 ef('F4','Stop supply fuse TBD','FUSED','STOP_TAP','Independently protected supply input')
 external('PS1','PYH200-72WS24 carrier',boxpins(['VIN+','VIN-','OUT+','OUT-'],[1,2]),seq(['STOP_TAP',G,'STOP_24',G]),
          url='https://product.tdk.com/system/files/dam/doc/product/power/switching-power/dc-dc-converter/catalog/pyh200_e.pdf', mpn='TDK-Lambda PYH200-72WS24',desc='External 24 V, 8.4 A nominal; apply vendor input/output carrier circuit')
-external('X1','AUX auxiliary power',boxpins(['AUX+','AUX-'],[1,2]),seq(['LOGIC_TAP',G]),desc='AUX logic only')
+external('X1','stop-logic auxiliary power',boxpins(['stop-logic+','stop-logic-'],[1,2]),seq(['LOGIC_TAP',G]),desc='stop-logic logic only')
 ext_r('W1','Removable motor busbar','MOTOR_FUSED','MOTOR_IN','Bolted link; remove only when shunt option installed','No feeder current through PCB copper')
 coil_names={'1':'Main in','2':'Main out','A1':'Coil +','A2':'Coil -','11':'EDM COM','12':'EDM NC','14':'EDM NO','21':'Status COM','22':'Status NC','24':'Status NO'}
 for k,a,b,enable,ret,e1,e2,fb in [(2,'MOTOR_IN','PRE_IN','COIL2_24','COIL2_RET','EDM_1','EDM_2','K2_FB'),

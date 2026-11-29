@@ -1,4 +1,8 @@
 (fp_lib_table
   (version 7)
   (lib (name "H723")(type "KiCad")(uri "${KIPRJMOD}/H723.pretty")(options "")(descr "CTRL STM32H723 project footprints"))
+
+  (lib (name Package_DIP)(type KiCad)(uri ${KICAD9_FOOTPRINT_DIR}/Package_DIP.pretty)(options "")(descr "Through hole IC packages, DIP"))
+  (lib (name "WBR_Footprints")(type "KiCad")(uri "${KIPRJMOD}/WBR_Footprints.pretty")(options "")(descr "WBR project footprints"))
+  (lib (name Package_SO)(type KiCad)(uri ${KICAD9_FOOTPRINT_DIR}/Package_SO.pretty)(options "")(descr "Small Outline Integrated Circuits (SOIC, SSOP, xSOP, xSO)"))
 )

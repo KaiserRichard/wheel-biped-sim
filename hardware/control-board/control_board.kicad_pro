@@ -226,7 +226,16 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|571500|647700|2a7da1db-2e96-4904-8f39-8956ef6e6827|5df7e0ef-8f1d-476d-adc9-364cb51422b1|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb44|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb44|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb44",
+        "The IMU sensor SPI connection joins SDO1 and SDO2 on MISO. The independent active-low selects must be mutually exclusive."
+      ],
+      [
+        "pin_to_pin|723900|2108200|f70ae56f-1c78-4d31-9609-8bb46fcae014|375492ab-ed1e-419a-80d3-b3e1414ae826|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb22|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb22|/83910dd9-7b31-43d3-a6a5-d0c1184dcb01/83910dd9-7b31-43d3-a6a5-d0c1184dcb22",
+        "STM32H723 VCAP pins 48 and 73 share the internal VCORE node. ST AN5419 Figure 4 shows the common node and both stabilization capacitors."
+      ]
+    ],
     "meta": {
       "version": 0
     },
