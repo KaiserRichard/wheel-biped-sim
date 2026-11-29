@@ -7,6 +7,7 @@
 #include <math.h>
 #include <stddef.h>
 #include <string.h>
+#include "wbr_math.h"
 
 /* FROM FILE: ctrl_rev4.net J5 RIGHT, J6 LEFT, J7 SPARE.
  * See can_map/REV4_CAN_MAPPING.md. Axis order and motor IDs stay unchanged. */

@@ -3,6 +3,7 @@
 #include <math.h>
 #include <stddef.h>
 #include <string.h>
+#include "wbr_math.h"
 
 static const double S11_EPS = 1e-9;
 static const double S11_HIP_NOLOAD_24V = 20.9;

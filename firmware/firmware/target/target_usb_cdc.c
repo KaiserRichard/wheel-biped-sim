@@ -11,6 +11,7 @@
 #include "usb_cdc_ep0.h"
 #include <math.h>
 #include <string.h>
+#include "wbr_math.h"
 
 PCD_HandleTypeDef g_hpcd_usb;
 

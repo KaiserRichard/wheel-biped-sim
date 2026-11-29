@@ -5,6 +5,7 @@
 
 #include <assert.h>
 #include <math.h>
+#include "wbr_math.h"
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>

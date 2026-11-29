@@ -28,6 +28,7 @@
 #include "s11_packet_policy.h"
 
 #include <math.h>
+#include "wbr_math.h"
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>

@@ -5,6 +5,7 @@
 
 #include <math.h>
 #include <string.h>
+#include "wbr_math.h"
 
 static float yt_clamp(float x, float lo, float hi)
 {

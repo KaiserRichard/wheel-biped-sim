@@ -8,6 +8,7 @@
 #endif
 #include <assert.h>
 #include <math.h>
+#include "wbr_math.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

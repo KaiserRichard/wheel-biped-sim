@@ -3,6 +3,7 @@
 #include <math.h>
 #include <stddef.h>
 #include <string.h>
+#include "wbr_math.h"
 
 static uint8_t is_active_state(SafetyState s)
 {

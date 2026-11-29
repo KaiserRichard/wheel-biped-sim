@@ -16,6 +16,7 @@
 #include <math.h>
 #include <stddef.h>
 #include <string.h>
+#include "wbr_math.h"
 
 static const float s_poly_coefficient[12][4] = {
 #include "python_gain_table.inc"

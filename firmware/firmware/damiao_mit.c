@@ -12,6 +12,7 @@
 
 #include <math.h>
 #include <stddef.h>
+#include "wbr_math.h"
 
 static uint8_t limits_valid(const DamiaoLimits *lim)
 {

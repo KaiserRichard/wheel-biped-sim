@@ -21,16 +21,14 @@ def main():
     common = ["-std=c11", "-Wall", "-Wextra", "-Wpedantic", "-Wshadow", "-Wconversion", "-ffp-contract=off"]
     common += ["-O2", "-DNDEBUG"] if args.release else ["-O0", "-g"]
     include = ["-Ifirmware", "-Is11_verified/tests"]
-    # MinGW math classification macros emit float-conversion diagnostics.
-    platform_flags = ["-Wno-error=float-conversion"] if os.name == "nt" else []
     objects = []
     for i, source in enumerate(sources):
         obj = out / f"module_{i}.o"
-        subprocess.run([args.cc, *common, "-Werror", *platform_flags, *include, "-c", source, "-o", str(obj)], cwd=ROOT, env=env, check=True)
+        subprocess.run([args.cc, *common, "-Werror", *include, "-c", source, "-o", str(obj)], cwd=ROOT, env=env, check=True)
         objects.append(str(obj))
-    tests = re.findall(r"^add_fw_test\(\s*(\w+)\s+(\S+)\s*\)", cmake, re.M)
+    tests = re.findall(r"^\s*add_fw_test\(\s*(\w+)\s+(\S+)\s*\)", cmake, re.M)
     tests = [(name, "tests/" + source) for name, source in tests]
-    tests += re.findall(r"^add_s11_verified_test\(\s*(\w+)\s+(\S+)\s*\)", cmake, re.M)
+    tests += re.findall(r"^\s*add_s11_verified_test\(\s*(\w+)\s+(\S+)\s*\)", cmake, re.M)
     passed = 0
     for name, source in tests:
         exe = out / (name + (".exe" if os.name == "nt" else ""))

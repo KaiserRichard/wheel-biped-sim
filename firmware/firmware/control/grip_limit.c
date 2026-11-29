@@ -7,6 +7,7 @@
 #include <math.h>
 #include <stddef.h>
 #include <string.h>
+#include "wbr_math.h"
 
 #define GRIP_G_M_S2 9.81f
 /* Development defaults; compile-time overridable for simulation tuning sweeps. */

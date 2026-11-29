@@ -2,6 +2,7 @@
 
 #include <math.h>
 #include <string.h>
+#include "wbr_math.h"
 
 #if defined(_WIN32)
 #define S11_EXPORT __declspec(dllexport)

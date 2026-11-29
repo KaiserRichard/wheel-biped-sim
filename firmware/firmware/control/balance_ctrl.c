@@ -10,6 +10,7 @@
 #include <math.h>
 #include <stddef.h>
 #include <string.h>
+#include "wbr_math.h"
 
 static const float RAD_TO_DEG_F = 57.29577951308232f;
 

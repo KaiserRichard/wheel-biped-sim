@@ -8,6 +8,7 @@
 
 #include <math.h>
 #include <string.h>
+#include "wbr_math.h"
 
 static uint8_t gate_estop_healthy(const BringupTickInput *in)
 {
