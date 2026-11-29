@@ -30,7 +30,7 @@ def shunt_lib():
  (pad "4" thru_hole circle (at 8.825 0) (size 3.8 3.8) (drill 2.25) (layers "*.Cu" "*.Mask"))
 )'''
     (folder/'WSBS8518_Kelvin.kicad_mod').write_text(raw,encoding='utf8')
-    (root/'fp-lib-table').write_text('(fp_lib_table (version 7) (lib (name "MotorPower") (type "KiCad") (uri "${KIPRJMOD}/MotorPower.pretty") (options "") (descr "HW2 shunt mounting pattern")))\n',encoding='utf8')
+    (root/'fp-lib-table').write_text('(fp_lib_table (version 7) (lib (name "MotorPower") (type "KiCad") (uri "${KIPRJMOD}/MotorPower.pretty") (options "") (descr "Motor power shunt mounting pattern")))\n',encoding='utf8')
     return folder
 def track(board,net,points,layer,w):
     for a,b in zip(points,points[1:]):

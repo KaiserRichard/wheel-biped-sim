@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parent
 LIB=Path(os.environ['KICAD9_SYMBOL_DIR'])
 PROJ='motor_power'
 PAGES={
- 'power': ('Motor feeder and external disconnects', ['Bolted off-board 6S feeder / contactors / six fused branches', 'Low-current sense taps and independent stop-logic/CTRL logic feed']),
+ 'power': ('Motor feeder and external disconnects', ['Bolted off-board 6S feeder / contactors / six fused branches', 'Low-current sense taps and independent stop-logic and CTRL logic feed']),
  'stop': ('Dual-channel stop circuit and coil switches', ['External safety latch in monitored falling-edge restart mode', 'Separate safety contacts in the two main coil supply paths']),
  'precharge': ('Differential precharge and hardware sequencing', ['K2 first, KP after proof, K1 after a bidirectional differential check', 'Non-retriggerable hardware window and delayed feedback fault']),
  'clamp': ('Self-powered link clamp', ['Kelvin taps at the link busbars and separate source-reference return', 'Independent analog regulation, comparator and pulsed dump switch']),
@@ -222,10 +222,10 @@ def export():
     root.extend([drawtext('root title','WBR / 6S motor power',19.05,19,3),drawtext('root context','Controller PCB, bolted feeder and stop-loop harness',19.05,25,1.45),
        drawtext('root scope','18.0–25.2 V nominal pack / 30 A hot feeder design screen',152,46,1.45),
        drawtext('root safety','Independent hardwired disconnect and downstream dump',152,54,1.45),
-       drawtext('root release','Design-only / consult HW2_REPORT before any build',152,62,1.45),'(sheet_instances (path "/" (page "1")))',')'])
+       drawtext('root release','Design-only / consult MOTOR_POWER_DESIGN_NOTES before any build',152,62,1.45),'(sheet_instances (path "/" (page "1")))',')'])
     (ROOT/(PROJ+'.kicad_sch')).write_text('\n'.join(root)+'\n',encoding='utf8')
     (ROOT/'motor_power_symbols.kicad_sym').write_text('(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)\n'+'\n'.join(wirefmt(custom_symbol(n,False)) for n in sorted(custom_defs))+'\n)\n', encoding='utf8')
-    (ROOT/'sym-lib-table').write_text('(sym_lib_table (version 7) (lib (name "MotorPower") (type "KiCad") (uri "${KIPRJMOD}/motor_power_symbols.kicad_sym") (options "") (descr "Datasheet-mapped HW2 parts and harness devices")))\n',encoding='utf8')
+    (ROOT/'sym-lib-table').write_text('(sym_lib_table (version 7) (lib (name "MotorPower") (type "KiCad") (uri "${KIPRJMOD}/motor_power_symbols.kicad_sym") (options "") (descr "Datasheet-mapped motor power parts and harness devices")))\n',encoding='utf8')
     (ROOT/'.work'/'parts.json').write_text(json.dumps(parts,indent=2),encoding='utf8')
 if __name__=='__main__': export()
 

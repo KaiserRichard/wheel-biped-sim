@@ -124,7 +124,7 @@ def ors(ref,fun,xy): logic(ref,'SN74HCS32D',fun,xy,quadmap)
 def inv(ref,fun,xy): logic(ref,'SN74HCT14D',fun,xy,invmap)
 ands('U5',[('DV_FWD','DV_REV','DELTA_OK'),('K2_FB','MID_HIGH','K2_PROVED'),('K2_PROVED','DELTA_OK','READY'),('SAFE','WINDOW','PRE_WINDOW')],(40,41))
 ands('U6',[('PRE_WINDOW','READY','RUN_CLK'),('PRE_WINDOW','K2_PROVED','KP_READY'),('KP_READY','K1_NOT','KPRE_CMD'),('SAFE','K2_HOLD','K2_CMD')],(51,41))
-ands('U7',[('K1_FB','K2_PROVED','MAINS_FB'),('MAINS_FB','RUN','LINK_GOOD'),('SAFE','UNPROVED','FAULT_RAW'),('T11_PERMIT','FAULT_N','PERMIT_RELAY')],(63,37))
+ands('U7',[('K1_FB','K2_PROVED','MAINS_FB'),('MAINS_FB','RUN','LINK_GOOD'),('SAFE','UNPROVED','FAULT_RAW'),('CTRL_PERMIT','FAULT_N','PERMIT_RELAY')],(63,37))
 ors('U8',[('RUN','WINDOW','K2_HOLD'),('WINDOW','LINK_GOOD','STAGE_OK'),('FAULT_LOCAL','CLAMP_FAULT','TRIP_REQ')],(63,48))
 inv('U9',[('SAFE_N','SAFE'),('K1_FB','K1_NOT'),('STAGE_OK','UNPROVED'),('FAULT_DELAY','FAULT_DELAY_N'),('FAULT_DELAY_N','FAULT_LOCAL')],(52,49))
 custom('SN74HC74','SN74HC74D','U10',logic_fp,boxpins(['1CLR#','1D','1CLK','1PRE#','1Q','1Q#','GND','2Q#','2Q','2PRE#','2CLK','2D','2CLR#','VCC'],
@@ -136,7 +136,7 @@ r('R62','100k','FAULT_RAW','FAULT_DELAY',(70,45))
 c('C6','220 nF','FAULT_DELAY',G,(74,45))
 d('D7','1N4148W','FAULT_DELAY','FAULT_RAW',(78,45))
 for i,p in enumerate([(42,46),(52,46),(62,42),(63,54),(52,54),(74,33)],7): dec('C'+str(i),CTL,p)
-inv('U11',[('PERMIT_IN','PERMIT_N'),('PERMIT_N','T11_PERMIT'),('FAULT_LOCAL','FAULT_N'),('CLAMP_OPT_N','CLAMP_FAULT')],(74,52))
+inv('U11',[('PERMIT_IN','PERMIT_N'),('PERMIT_N','CTRL_PERMIT'),('FAULT_LOCAL','FAULT_N'),('CLAMP_OPT_N','CLAMP_FAULT')],(74,52))
 dec('C13',CTL,(79,54))
 r('R63','10k','PERMIT_IN',G,(79,51))
 r('R64','10k',CTL,'CLAMP_OPT_N',(79,48))
@@ -202,20 +202,20 @@ j('J8','CTRL STATUS / PERMIT',[G,'PERMIT_IN','K1_FB_N','K2_FB_N','LINK_GOOD_N','
 for i,gg,dd,p in [(9,'K1_FB','K1_FB_N',(56,62)),(10,'K2_FB','K2_FB_N',(59,62)),(11,'LINK_GOOD','LINK_GOOD_N',(62,62)),
             (12,'CLAMP_FAULT','CLAMP_FAULT_N',(65,62)),(13,'SAFE','ESTOP_OK_N',(68,62))]:
     nmos('Q'+str(i),'2N7002',gg,dd,G,p)
-j('J9','DNP MONITOR I2C',[G,'T11_3V3','INA_SDA','INA_SCL','INA_ALERT'],(78,60),'jst',desc='Separate optional monitor harness, 3.3 V pull-ups at host')
+j('J9','DNP MONITOR I2C',[G,'CTRL_3V3','INA_SDA','INA_SCL','INA_ALERT'],(78,60),'jst',desc='Separate optional monitor harness, 3.3 V pull-ups at host')
 parts[-1]['dnp']=True
 custom('Shunt_Bolted_Kelvin','WSBS8518L5000JT35','RS1','MotorPower:WSBS8518_Kelvin',
        boxpins(['I+ stud','I− stud','S+','S−'],[1,3]),seq(['MOTOR_FUSED','MOTOR_IN','IS_P','IS_N']),(84,71),
        dnp=True,url='https://www.vishay.com/docs/30355/wsbs8518-35.pdf',
        desc='500 µΩ / stud-to-stud harness current; mechanical approval required')
 add('U17','INA228AIDGSR','Sensor_Energy:INA228','Package_SO:VSSOP-10_3x3mm_P0.5mm',
-    seq([G,G,'INA_ALERT','INA_SDA','INA_SCL','T11_3V3',G,'INA_VBUS','INA_N','INA_P']),(83,54),dnp=True,desc='85 V common mode, address 0x40 with A0/A1 low')
+    seq([G,G,'INA_ALERT','INA_SDA','INA_SCL','CTRL_3V3',G,'INA_VBUS','INA_N','INA_P']),(83,54),dnp=True,desc='85 V common mode, address 0x40 with A0/A1 low')
 r('R82','10 Ω','IS_P','INA_P',(88,53),dnp=True)
 r('R83','10 Ω','IS_N','INA_N',(88,56),dnp=True)
 c('C18','100 nF','INA_P','INA_N',(88,59),dnp=True)
 r('R84','4.7 Ω','IS_N','INA_VBUS',(87,62),dnp=True)
-c('C19','100 nF','T11_3V3',G,(79,53),dnp=True)
-flag(6,'T11_3V3')
+c('C19','100 nF','CTRL_3V3',G,(79,53),dnp=True)
+flag(6,'CTRL_3V3')
 
 p=next(p for p in parts if p['ref']=='U1')
 p.update(value='LM317HVT/NOPB',mpn='LM317HVT/NOPB',lib='MotorPower:LM317HV_TO220',
