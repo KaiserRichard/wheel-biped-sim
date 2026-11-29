@@ -118,3 +118,15 @@ Everything here is simulation or design: no board has been built and no motor ha
 ## Physical AI: Domain-randomization ablation
 
 <table><tr><td align="center"><a href="studies/physical_ai/dr_ablation/demo/nominal_vs_worst_3d.mp4"><img src="studies/physical_ai/dr_ablation/demo/hero_3d.png" alt="Simulated controller robustness by perturbation stage"></a><br>How cumulative perturbations affect the unchanged simulated balance controller.</td></tr></table>
+
+## Simulink / Simscape models
+
+Grouped overviews of the studio models (simulation only). Each folder also has controller, estimator or drive, and mechanics close-ups. Wiring was checked by update diagnostics, an algebraic-loop query and a smoke simulation before publishing.
+
+<table>
+<tr><td><b>M12</b><br>Switched-drive FOC model</td><td><a href="media/figures/simulink/M12/M12_overview.png"><img src="media/figures/simulink/M12/M12_overview.png" width="560"></a></td></tr>
+<tr><td><b>M13</b><br>Full robot with estimator loop</td><td><a href="media/figures/simulink/M13/M13_overview.png"><img src="media/figures/simulink/M13/M13_overview.png" width="560"></a></td></tr>
+<tr><td><b>M14</b><br>R2 nominal mission</td><td><a href="media/figures/simulink/M14/M14_overview.png"><img src="media/figures/simulink/M14/M14_overview.png" width="560"></a></td></tr>
+<tr><td><b>M15</b><br>5.1 kg mass check</td><td><a href="media/figures/simulink/M15/M15_overview.png"><img src="media/figures/simulink/M15/M15_overview.png" width="560"></a></td></tr>
+<tr><td><b>M16</b><br>Nominal H1 model</td><td><a href="media/figures/simulink/M16/M16_overview.png"><img src="media/figures/simulink/M16/M16_overview.png" width="560"></a></td></tr>
+</table>
