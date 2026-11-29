@@ -101,6 +101,11 @@ STL_ALLOWLIST = {
 FORBIDDEN_DIRS = {".venv", "venv", ".env", ".aws", ".agents", ".co" + "dex", ".cl" + "aude", "__pycache__", ".pytest_cache"}
 # Only these reviewed PNG paths and exact bytes are accepted.
 PNG_ALLOWLIST = {
+    'studies/telecom_links/tel_lab/media/video_preview.png': '26598ef194679264f53d4018fe6e79633c677d63348daec25f29e175d1a87ee3',
+    'studies/telecom_links/tel_lab/media/radio_estop.png': '1f2a5dc03f3c08d63f69150d18e3cc6cfdcf0dc89998133a7a138c848ebd8d1d',
+    'studies/telecom_links/tel_lab/media/can_load.png': '5632b2be4d9eeafa906a6d710959f57b102ca5ad0f52543e87a8180d16ac6e2e',
+    'studies/telecom_links/tel_lab/media/balance_boundary.png': 'd9adf3add538a177453ff0a7548af843b6dc7108df1761ce0f2542821c464e6c',
+    'studies/telecom_links/tel_lab/media/aoi_balance.png': '12e1706a1f26a4117a10cbd1fe65cc3965b9870bea77411a01b1b6a454a7c902',
     'media/hardware/CTRL-rev3/pcb-3d.png': 'd428c34cd175b329ba134aec7fb204d14fe73da9efdc0f681508784e33b25f96',
     'media/hardware/CTRL-rev3/pcb-bottom.png': 'c6804906c57ab246bf794638447c4f3abb2e4c1b74c3f995f020dd3120b9cf58',
     'media/hardware/CTRL-rev3/pcb-top.png': '8d825f6051e05354a34f88b077469487ccc21e80ea2c9a31178b4184426b6859',

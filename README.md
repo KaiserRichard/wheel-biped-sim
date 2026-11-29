@@ -122,6 +122,10 @@ Everything here is simulation or design: no board has been built and no motor ha
 
 <table><tr><td align="center"><a href="studies/physical_ai/comms_impair/demo/outage_3d.mp4"><img src="studies/physical_ai/comms_impair/demo/hero_3d.png" alt="Pilot command age distributions"></a><br>How simulated packet loss, jitter and retries change pilot command age.</td></tr></table>
 
+## Telecommunications: control links
+
+<table><tr><td align="center"><a href="studies/telecom_links/tel_lab/media/aoi_balance.mp4"><img src="studies/telecom_links/tel_lab/media/video_preview.png" alt="Packet age under burst loss next to the simulated balance pitch"></a><br>CAN vs CAN-FD bus load, age of information under burst loss, and radio stop-command deadlines (<a href="studies/telecom_links/README.md">study</a>).</td></tr></table>
+
 ## Physical AI: Domain-randomization ablation
 
 <table><tr><td align="center"><a href="studies/physical_ai/dr_ablation/demo/nominal_vs_worst_3d.mp4"><img src="studies/physical_ai/dr_ablation/demo/hero_3d.png" alt="Simulated controller robustness by perturbation stage"></a><br>How cumulative perturbations affect the unchanged simulated balance controller.</td></tr></table>
