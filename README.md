@@ -118,6 +118,8 @@ Everything here is simulation or design: no board has been built and no motor ha
 
 <table><tr><td align="center"><a href="models/wbr_cad/README.md"><img src="models/wbr_cad/wbr_cad_hero.png" alt="WBR CAD model in MuJoCo"></a><br>The robot's own CAD design as an articulated MuJoCo model: two closed five-bar legs, 11 meshes.</td></tr></table>
 
+Interactive 3D view of the full CAD assembly (rotate and inspect each part in the browser): [Wheel-Biped Robot on Tnkr](https://tnkr.ai/projects/central-docs/283158b2-2fb7-475d-be9a-ff1e3a50238b).
+
 ## Physical AI: Communication impairments
 
 <table><tr><td align="center"><a href="studies/physical_ai/comms_impair/demo/outage_3d.mp4"><img src="studies/physical_ai/comms_impair/demo/hero_3d.png" alt="Pilot command age distributions"></a><br>How simulated packet loss, jitter and retries change pilot command age.</td></tr></table>
