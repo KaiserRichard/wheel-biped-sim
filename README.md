@@ -96,6 +96,8 @@ Pin review (29 Nov): the 6S power board passed a pin-by-pin symbol check, and th
 | Perception and SLAM | Dataset-free perception scripts and an RGB-D SLAM launch kit | [perception/README.md](perception/README.md), [slam/README.md](slam/README.md) |
 | Studies | Sensitivity, contact, timestep and sim-to-real studies | [docs/studies/](docs/studies/), [sim-to-real checklist](docs/sim-to-real/sim-to-real-checklist.md) |
 
+> **Note on delay numbers.** Delay numbers on this page come from different controllers, masses and pass tests, and most count *total* command transport; the delay-aware studies (`studies/delay_aware_v*`) use *extra* delay on top of the firmware schedule, so the numbers are not directly comparable.
+
 ## Quick start
 
 Use Python with NumPy, SciPy, MuJoCo 3.3.7, and pytest. These commands were run on CPU:
