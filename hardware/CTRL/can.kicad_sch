@@ -4,9 +4,9 @@
   (uuid "83910dd9-7b31-43d3-a6a5-d0c1184dcb33")
   (paper "A3")
   (title_block
-    (title "CTRL rev4 / can")
-    (date "2026-11-18")
-    (rev "4")
+    (title "CTRL rev4B / can")
+    (date "2026-12-02")
+    (rev "4B")
     (company "Design-only learning exercise")
     (comment 1 "CAN1: Right Motors (PD0 RX / PD1 TX)")
     (comment 2 "CAN2: Left Motors (PB5 RX / PB6 TX)")

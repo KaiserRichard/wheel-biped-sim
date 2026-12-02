@@ -11,6 +11,28 @@
 
 [UNKNOWN] Both boards are design-only and require bench confirmation. The renders below show the earlier archived revisions.
 
+## Rev 4 fix pass (design only)
+
+The motor board now has eight plated 1.30 mm holes for relay K4, with updated
+copper routing and a 0.15 mm minimum silkscreen clearance. CTRL labels 37
+isolated pads to match the schematic. Its shared RESET and IMU sensor data
+connections are unchanged. AUX widens 20 converter input traces to 0.40 mm and
+removes a short branch already served by the copper pour.
+
+All three boards had zero layout rule errors, layout warnings, open connections,
+schematic mismatches, and electrical rule errors. AUX had six documented
+warnings for unused switch terminals tied to ground. CTRL retained three
+documented electrical-rule exclusions.
+
+| Board | Updated board views |
+| --- | --- |
+| Motor power | [Top](../media/hardware/motor-power-board-rev4/pcb-top.png) · [Bottom](../media/hardware/motor-power-board-rev4/pcb-bottom.png) |
+| CTRL | [Top](../media/hardware/CTRL-rev4/pcb-top.png) · [Bottom](../media/hardware/CTRL-rev4/pcb-bottom.png) |
+| AUX | [Top](../media/hardware/AUX-rev4/pcb-top.png) · [Bottom](../media/hardware/AUX-rev4/pcb-bottom.png) |
+
+The motor Q1/D11 dump/clamp pulse qualification is still open. Nothing was
+ordered or fabricated.
+
 # Wheel-biped electronics in KiCad 9
 
 | 6S auxiliary power board | STM32H723 control board |

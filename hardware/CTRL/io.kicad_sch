@@ -4,9 +4,9 @@
   (uuid "83910dd9-7b31-43d3-a6a5-d0c1184dcb66")
   (paper "A3")
   (title_block
-    (title "CTRL rev4 / io")
-    (date "2026-11-18")
-    (rev "4")
+    (title "CTRL rev4B / io")
+    (date "2026-12-02")
+    (rev "4B")
     (company "Design-only learning exercise")
     (comment 1 "Raspberry Pi 5 High-Speed UART Communication (USART3 PD8/PD9)")
     (comment 2 "I2C1 Expansion Header + 2.2k Pull-Ups | SPI3 Expansion Header")

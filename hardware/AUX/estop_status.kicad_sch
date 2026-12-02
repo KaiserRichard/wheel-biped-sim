@@ -1,4 +1,4 @@
-(kicad_sch (version 20250114) (generator "wbr_tools") (uuid "21389dd5-359e-5b5b-af43-935baaa24219") (paper "A2") (title_block (title "AUX rev5 / estop status") (date "2026-11-18") (rev "5") (company "WBR hardware learning lab") (comment 1 "6S auxiliary power only; design-only learning drawing")) (lib_symbols (symbol "Isolator:4N25"
+(kicad_sch (version 20250114) (generator "wbr_tools") (uuid "21389dd5-359e-5b5b-af43-935baaa24219") (paper "A2") (title_block (title "AUX rev5B / estop status") (date "2026-12-02") (rev "5B") (company "WBR hardware learning lab") (comment 1 "6S auxiliary power only; design-only learning drawing")) (lib_symbols (symbol "Isolator:4N25"
 		(pin_names
 			(offset 1.016)
 		)

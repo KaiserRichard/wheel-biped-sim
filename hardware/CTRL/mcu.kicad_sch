@@ -3,7 +3,7 @@
   (generator "eeschema")
   (uuid "83910dd9-7b31-43d3-a6a5-d0c1184dcb22")
   (paper "A3")
-  (title_block (title "CTRL rev4 / mcu") (date "2026-11-18") (rev "4") (company "Design-only learning exercise") (comment 1 "STM32H723VGT6 LQFP100 | Full Decoupling | 2.2uF VCAP") (comment 2 "24MHz HSE Crystal | Native USB-C FS | SWD 2x5 | Debug UART") (comment 3 "RUN/FAULT LEDs | Buzzer Driver"))
+  (title_block (title "CTRL rev4B / mcu") (date "2026-12-02") (rev "4B") (company "Design-only learning exercise") (comment 1 "STM32H723VGT6 LQFP100 | Full Decoupling | 2.2uF VCAP") (comment 2 "24MHz HSE Crystal | Native USB-C FS | SWD 2x5 | Debug UART") (comment 3 "RUN/FAULT LEDs | Buzzer Driver"))
   (lib_symbols
     (symbol "MCU_ST_STM32H7:STM32H723VGTx"
 		(exclude_from_sim no)

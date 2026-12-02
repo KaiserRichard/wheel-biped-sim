@@ -4,9 +4,9 @@
   (uuid "83910dd9-7b31-43d3-a6a5-d0c1184dcb44")
   (paper "A3")
   (title_block
-    (title "CTRL rev4 / IMU sensor")
-    (date "2026-11-18")
-    (rev "4")
+    (title "CTRL rev4B / IMU sensor")
+    (date "2026-12-02")
+    (rev "4B")
     (company "Design-only learning exercise")
     (comment 1 "IMU sensor connected via dedicated SPI4 bus (10 MHz max)")
     (comment 2 "Independent Chip Selects: ACC_CS (PE3), GYRO_CS (PE4)")

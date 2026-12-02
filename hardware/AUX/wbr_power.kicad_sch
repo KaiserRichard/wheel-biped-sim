@@ -3,7 +3,7 @@
   (generator "wbr_tools")
   (uuid "929165a7-8b3d-5939-81e8-1a64179e718a")
   (paper "A3")
-  (title_block (title "AUX rev5 / Auxiliary power") (date "2026-11-18") (rev "5"))
+  (title_block (title "AUX rev5B / Auxiliary power") (date "2026-12-02") (rev "5B"))
   (lib_symbols
     
   )

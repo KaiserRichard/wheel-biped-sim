@@ -209,6 +209,12 @@ PNG_ALLOWLIST = {
     'demo/overlay.png': '4bde18346fe6b80c0eb482b1087720c8b1a78142e79d3d863fc6efedd50670cb',
     'media/hardware/motor-power-board-perspective.png': '78ca05c1a80f05e9429b6497bca2bc988a6cb45aff40ecc27c79ec1ca2a4aa5b',
     'media/hardware/motor-power-board-top.png': '703d5a0b8c8466b09cb09c9dd2a5899db1ef6d752c989a0bc2d96f2cf9113bc4',
+    'media/hardware/AUX-rev4/pcb-bottom.png': '19b8853ae6051f2c43af0a8b164cc37ca41b4fe650c6ab712ab5af2045fe566b',
+    'media/hardware/AUX-rev4/pcb-top.png': '323b1c61fc5383ae19515779e212a58ba8e6df2b60e791743f6df469975ba0fd',
+    'media/hardware/CTRL-rev4/pcb-bottom.png': '022830f83903dd266ab93ea9fca79933cbd4c1292cd9223b00df7cfa1599a9d3',
+    'media/hardware/CTRL-rev4/pcb-top.png': '16d72b351cbcdf81da36d1b104bdc111a875bfe7bc5d11ad68fd17f8527945c8',
+    'media/hardware/motor-power-board-rev4/pcb-bottom.png': '2ff8d3b58c1b16684d26276d2729bb4f0e49a3cc8f84631249f59dd42816bdfa',
+    'media/hardware/motor-power-board-rev4/pcb-top.png': '304b015c807978e639ce1cfbf05fb9f003290ca316eee676cc8baf86cefec2c7',
 }
 # No compressed additions are approved in this P3-only batch.
 GZIP_ALLOWLIST = frozenset()

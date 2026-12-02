@@ -3,7 +3,7 @@
   (generator "eeschema")
   (uuid "83910dd9-7b31-43d3-a6a5-d0c1184dcb01")
   (paper "A3")
-  (title_block (title "CTRL rev4 / Robot controller") (date "2026-11-18") (rev "4") (company "Learning Design Exercise - Not Ordered / No Purchases") (comment 1 "Master Block Diagram & System Architecture") (comment 2 "Target: 6S Li-ion/LiPo Pack (18.0 - 25.2V), parts >= 40V") (comment 3 "MCU: STM32H723VGT6 LQFP100 | 3x FDCAN | On-board IMU") (comment 4 "Credit: Tran Nguyen Binh (DM-jump reference)"))
+  (title_block (title "CTRL rev4B / Robot controller") (date "2026-12-02") (rev "4B") (company "Learning Design Exercise - Not Ordered / No Purchases") (comment 1 "Master Block Diagram & System Architecture") (comment 2 "Target: 6S Li-ion/LiPo Pack (18.0 - 25.2V), parts >= 40V") (comment 3 "MCU: STM32H723VGT6 LQFP100 | 3x FDCAN | On-board IMU sensor") (comment 4 "Credit: Tran Nguyen Binh (DM-jump reference)"))
   (lib_symbols
     
   )
