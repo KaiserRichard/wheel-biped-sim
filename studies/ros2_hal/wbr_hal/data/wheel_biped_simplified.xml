@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!-- Clearly labelled fallback model: it is not a recovered project CAD model. -->
+<mujoco model="wbr_simplified">
+  <option timestep="0.003003003003" gravity="0 0 -9.81" integrator="RK4"/>
+  <worldbody>
+    <geom name="floor" type="plane" size="10 10 .1" rgba=".18 .18 .18 1"/>
+    <body name="torso" pos="0 0 1.0">
+      <freejoint/>
+      <geom name="torso_geom" type="box" size=".25 .18 .35" mass="8" rgba=".15 .42 .62 1"/>
+      <body name="left_front_leg" pos="0 .14 -.3"><joint name="hip_front_left" type="hinge" axis="0 1 0"/><geom type="capsule" fromto="0 0 0 0 0 -.35" size=".06" mass="1"/></body>
+      <body name="right_front_leg" pos="0 -.14 -.3"><joint name="hip_front_right" type="hinge" axis="0 1 0"/><geom type="capsule" fromto="0 0 0 0 0 -.35" size=".06" mass="1"/></body>
+      <body name="left_rear_leg" pos="-.12 .14 -.3"><joint name="hip_rear_left" type="hinge" axis="0 1 0"/><geom type="capsule" fromto="0 0 0 0 0 -.35" size=".06" mass="1"/></body>
+      <body name="right_rear_leg" pos="-.12 -.14 -.3"><joint name="hip_rear_right" type="hinge" axis="0 1 0"/><geom type="capsule" fromto="0 0 0 0 0 -.35" size=".06" mass="1"/></body>
+      <body name="left_wheel" pos="0 .14 -.75"><joint name="wheel_left" type="hinge" axis="0 1 0"/><geom type="cylinder" euler="90 0 0" size=".16 .05" mass="1"/></body>
+      <body name="right_wheel" pos="0 -.14 -.75"><joint name="wheel_right" type="hinge" axis="0 1 0"/><geom type="cylinder" euler="90 0 0" size=".16 .05" mass="1"/></body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="hip_front_left_motor" joint="hip_front_left" gear="1" ctrlrange="-10 10"/>
+    <motor name="hip_front_right_motor" joint="hip_front_right" gear="1" ctrlrange="-10 10"/>
+    <motor name="hip_rear_left_motor" joint="hip_rear_left" gear="1" ctrlrange="-10 10"/>
+    <motor name="hip_rear_right_motor" joint="hip_rear_right" gear="1" ctrlrange="-10 10"/>
+    <motor name="wheel_left_motor" joint="wheel_left" gear="1" ctrlrange="-10 10"/>
+    <motor name="wheel_right_motor" joint="wheel_right" gear="1" ctrlrange="-10 10"/>
+  </actuator>
+</mujoco>

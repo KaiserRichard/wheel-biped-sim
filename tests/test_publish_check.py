@@ -9,6 +9,20 @@ import pytest
 from publish_check import MAX_TEXT_BYTES, PERCEPTION_IMAGE_ALLOWLIST, PNG_ALLOWLIST, ROOT, scan
 
 
+def test_hal_manifest_placeholder_is_file_and_byte_bound(tmp_path):
+    rel = Path('studies/ros2_hal/wbr_hal/package.xml')
+    manifest = tmp_path / rel
+    manifest.parent.mkdir(parents=True)
+    approved = (ROOT / rel).read_bytes()
+    manifest.write_bytes(approved)
+    assert scan(tmp_path) == []
+    manifest.write_bytes(approved + b'\n')
+    assert scan(tmp_path)
+    manifest.unlink()
+    (tmp_path / 'other.xml').write_bytes(approved)
+    assert scan(tmp_path)
+
+
 @pytest.mark.parametrize("corpus", [
     "firmware/tests/fz_data/healthy_corpus.bin",
     "firmware/tests/fz_data/lateral_lowmu_push_corpus.bin",

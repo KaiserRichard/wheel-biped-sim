@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<library path="wbr_hal">
+  <class name="wbr_hal/WbrHalSystem"
+         type="wbr_hal::WbrHalSystem"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>Wheel-biped HAL using the configured MuJoCo simulation backend.</description>
+  </class>
+</library>

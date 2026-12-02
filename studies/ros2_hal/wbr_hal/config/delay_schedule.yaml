@@ -1,0 +1,7 @@
+delay_ms:
+  hip_front_left: 0
+  hip_front_right: 1
+  hip_rear_left: 2
+  hip_rear_right: 3
+  wheel_left: 4
+  wheel_right: 5
