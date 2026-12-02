@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Wheel-biped | Firmware timing</title>
+<style>
+:root{color-scheme:dark;--bg:#090909;--card:#181818;--line:#323232;--accent:#1ED760;--text:#fff;--muted:#b3b3b3;--left:#82c7ff;--right:#ffbe76;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 Inter,system-ui,sans-serif}main{max-width:1450px;margin:auto;padding:28px clamp(12px,3%,44px)}
+header{margin-bottom:20px}.kicker{margin:0 0 4px;color:var(--accent);font:700 12px/1.4 var(--mono);text-transform:uppercase}h1,h2,p{margin:0}h1{font-size:29px;line-height:1.2}h2{font-size:17px}p{color:var(--muted)}.intro{margin-top:7px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:16px;border-block:1px solid var(--line);padding:12px 0;margin-bottom:16px}.schedules{display:flex;gap:4px}.schedules label{position:relative}.schedules input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}.schedules span,button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--text);font:600 13px Inter,system-ui,sans-serif}.schedules input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--bg)}.schedules input:focus-visible+span,button:focus-visible,input[type=range]:focus-visible{outline:2px solid var(--text);outline-offset:2px}button{cursor:pointer}button:hover{border-color:var(--accent)}.transport{display:flex;gap:5px}.transport button:first-child{min-width:86px}.transport button:last-child{min-width:67px}.transport svg{width:14px;height:14px;margin-right:6px;fill:currentColor}
+.delay{display:grid;grid-template-columns:1fr auto;gap:2px 8px;flex:1 1 160px;max-width:310px;font-size:13px}.delay input,.scrub input{width:100%;margin:0;accent-color:var(--accent)}.delay input{grid-column:1/-1}output,.metric{font:13px var(--mono);color:var(--accent);white-space:nowrap}
+.panels{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:14px;align-items:start}.panel{min-width:0;border-radius:8px;border:1px solid var(--line);background:var(--card);padding:14px}.panel-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px}.scope{font:12px var(--mono);color:var(--muted)}.subtitle{margin-top:4px;min-height:3em;font-size:13px}.chart{display:block;width:100%;overflow:hidden}.legend{display:flex;flex-wrap:wrap;gap:5px 14px;color:var(--muted);font-size:12px;margin-top:2px}.mark{display:inline-block;margin-right:5px;color:var(--accent)}.left{color:var(--left)}.right{color:var(--right)}.scrub{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;font-size:13px;margin-top:8px}.provenance{margin-top:10px;overflow-wrap:anywhere;font-size:12px}.takeaway{margin-top:12px;font-size:13px}.takeaway strong{color:var(--text)}
+@media(max-width:850px){.panels{grid-template-columns:minmax(0,1fr)}}@media(max-width:440px){main{padding-top:17px}h1{font-size:25px}.panel{padding:10px}.toolbar{gap:10px}.delay{order:3;max-width:none;flex-basis:100%}.schedules span{padding-inline:9px}.transport button{padding-inline:8px}.subtitle{min-height:0}}
+</style>
+<style>.panels{display:block}.scrub{margin-top:12px}</style>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">Wheel-biped / simulation</p>
+<h1>Firmware timing</h1>
+<p class="intro">A shared delay shifts every command. The send order and side clocks determine which commands arrive together.</p>
+</header>
+<div class="toolbar">
+<div class="schedules" role="group" aria-label="Schedule">
+<label><input type="radio" name="schedule" value="lumped"><span>Lumped</span></label>
+<label><input type="radio" name="schedule" value="staggered" checked><span>Staggered</span></label>
+<label><input type="radio" name="schedule" value="wheel-first"><span>Wheel-first</span></label>
+</div>
+<div class="delay"><label for="delay">Extra transport</label><output id="delay-value" for="delay"></output><input id="delay" type="range"></div>
+<div class="transport">
+<button id="play" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"><path id="play-icon" d="M4 2l10 6-10 6z"></path></svg><span id="play-label">Play</span></button>
+<button id="step" type="button" title="Advance one timing step"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l9 6-9 6zM12 2h2v12h-2z"></path></svg>Step</button>
+</div>
+</div>
+<div class="panels">
+<section class="panel" aria-labelledby="timing-title">
+<div class="panel-head"><h2 id="timing-title">Command timeline</h2><output class="metric" id="clock"></output></div>
+<p class="subtitle" id="schedule-note"></p>
+<svg id="timeline" height="330" class="chart" role="img" aria-labelledby="timing-title timeline-desc"></svg>
+<div class="legend"><span><b class="mark left">L</b>Left</span><span><b class="mark right">R</b>Right</span><span>Re: rear · Fr: front · Wh: wheel</span><span><b class="mark">●</b>Applies at actuator input</span></div>
+<p class="takeaway"><strong>Held age</strong> is time since compute for the command currently applied, before motor lag. It grows between arrivals and drops when a newer command takes over.</p>
+</section>
+</div>
+<div class="scrub"><label for="seek">Replay time</label><input id="seek" type="range" min="0"></div>
+</main>
+<script type="application/json" id="timing-data">
+{"periodMs":3,"stepMs":0.5,"maxDelayMs":10,"t1RightPhaseMs":1.5,"motorNames":["Re","Fr","Wh"],"schedules":{"lumped":{"phases":[0,0],"slots":[0,0,0],"order":[0,1,2],"bus":false},"staggered":{"phases":[0,1.5],"slots":[0,1,2],"order":[0,1,2],"bus":true},"wheel-first":{"phases":[0,0],"slots":[0,0,0],"order":[2,0,1],"bus":true}}}
+</script>
+<script>
+'use strict';
+const config = JSON.parse(document.getElementById('timing-data').textContent);
+const byId = id => document.getElementById(id);
+const names = config.motorNames;
+const colors = ['#82c7ff', '#ffbe76'];
+const views = {lumped:'Lumped delay: all motors receive a common transport delay; individual CAN frames are not modeled.',
+  staggered:`${config.periodMs} ms loop. Rear, front, then wheel, ${config.schedules.staggered.slots[1]} ms apart. Right compute starts ${config.t1RightPhaseMs} ms after left.`,
+  'wheel-first':'Both sides compute together. Wheel-first ordering is listed on each bus; all frames share one instant in the model.'};
+const timingOnlyStart = 8.5;
+const timingOnlyEnd = 30;
+const playbackMsPerSecond = 8;
+const initialDelay = 4;
+let state = {schedule: 'staggered', delayMs: initialDelay, nowMs: timingOnlyStart, playing: false};
+let lastFrame;
+let frameId;
+
+function clockEvents(schedule, startMs, endMs, periodMs) {
+  const first = Math.max(0, Math.ceil((startMs - schedule.phases[1]) / periodMs));
+  const last = Math.floor(endMs / periodMs);
+  const events = [];
+  for (let tick = first; tick <= last; tick += 1) {
+    for (const [side, phase] of schedule.phases.entries()) {
+      const computeMs = tick * periodMs + phase;
+      if (computeMs >= startMs && computeMs <= endMs) events.push({side, computeMs});
+    }
+  }
+  return events;
+}
+
+function commandAt(clock, motor, schedule, delayMs) {
+  const sendMs = clock.computeMs + schedule.slots[motor];
+  return {...clock, motor, sendMs, applyMs: sendMs + delayMs};
+}
+
+function step(config, {schedule, delayMs, nowMs}, startMs, endMs) {
+  const spec = config.schedules[schedule];
+  const commands = clockEvents(spec, startMs - delayMs - Math.max(...spec.slots), endMs, config.periodMs)
+    .flatMap(clock => spec.order.map(motor => commandAt(clock, motor, spec, delayMs)));
+  const held = spec.phases.map((phase, side) => spec.slots.map((slot, motor) => {
+    const tick = Math.floor((nowMs - phase - slot - delayMs) / config.periodMs);
+    if (tick < 0) return null;
+    return nowMs - commandAt({side, computeMs: tick * config.periodMs + phase}, motor, spec, delayMs).computeMs;
+  }));
+  return {commands, held, clocks: clockEvents(spec, startMs, endMs, config.periodMs)};
+}
+
+const fmt = value => value.toFixed(1);
+const svgText = (x, y, text, fill = '#b3b3b3', anchor = 'start') =>
+  `<text x="${x}" y="${y}" fill="${fill}" text-anchor="${anchor}" font-size="11">${text}</text>`;
+const line = (x1,y1,x2,y2,stroke,extra = '') => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${stroke}" ${extra}/>`;
+const dot = (x,y,r,fill) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>`;
+const box = (x,y,w,h,fill) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/>`;
+
+function timelineSvg(width, options) {
+  const {nowMs, schedule, delayMs} = options;
+  const from = Math.max(0, (Math.floor(nowMs / config.periodMs) - 3) * config.periodMs);
+  const to = from + config.periodMs * (width < 440 ? 5 : 6);
+  const left = 57, right = width - 72;
+  const x = time => left + (time - from) / (to - from) * (right - left);
+  const inView = time => time >= from && time <= to;
+  const data = step(config, options, from, to);
+  const motorY = (side, motor) => 173 + side * 76 + motor * 22;
+  const ageScale = config.maxDelayMs + config.periodMs + Math.max(...config.schedules.staggered.slots);
+  const parts = ['<desc id="timeline-desc">Compute ticks, CAN send slots, motor apply instants and current ages for both sides.</desc>',
+    svgText(left, 13, 'Time (ms)'), svgText(width-2, 13, 'Age (ms)', '#b3b3b3', 'end'),
+    svgText(0, 47, 'Compute'), svgText(0, 78, 'CAN L', colors[0]), svgText(0, 117, 'CAN R', colors[1]),
+    svgText(0, 148, 'Applies'),
+    line(0, 133, width, 133, '#323232')];
+  for (let time = from; time <= to; time += 1) {
+    const major = time % config.periodMs === 0;
+    parts.push(line(x(time),28,x(time),305,major ? '#414141' : '#242424'));
+    if (major) parts.push(svgText(x(time),24,time,'#b3b3b3','middle'));
+  }
+  for (const {side, computeMs} of data.clocks) {
+    const yy = 39 + side * 9;
+    parts.push(line(x(computeMs),yy-4,x(computeMs),yy+4,colors[side],'stroke-width="2"'));
+  }
+  if (!config.schedules[schedule].bus) {
+    parts.push(svgText((left+right)/2, 97, 'No CAN slots', '#b3b3b3', 'middle'));
+  } else {
+    for (const event of data.commands) {
+      if (!inView(event.sendMs)) continue;
+      const order = config.schedules[schedule].order.indexOf(event.motor);
+      const yy = 76 + event.side * 39 + (order-1)*11;
+      parts.push(`<path d="M${x(event.sendMs)-3},${yy}l3,-3 3,3 -3,3z" fill="${colors[event.side]}"/>`,
+        svgText(x(event.sendMs) + (event.sendMs === to ? -5 : 4), yy+3, names[event.motor], colors[event.side], event.sendMs === to ? 'end' : 'start'));
+    }
+  }
+  for (const event of data.commands) {
+    if (inView(event.applyMs)) parts.push(dot(x(event.applyMs), motorY(event.side,event.motor)-4, 3,
+      event.applyMs <= nowMs ? '#1ed760' : '#686868'));
+  }
+  parts.push(line(x(nowMs),29,x(nowMs),306,'#1ed760','stroke-width="1.5"'),
+    line(0,235,width,235,'#323232'));
+  data.held.forEach((ages, side) => ages.forEach((age, motor) => {
+    const yy = motorY(side, motor);
+    parts.push(svgText(0, yy, `${side === 0 ? 'L' : 'R'} ${names[motor]}`, colors[side]),
+      box(right+8, yy-3, 23, 3, '#393939'));
+    if (age !== null) parts.push(box(right+8, yy-3, 23*age/ageScale, 3, '#1ed760'));
+    parts.push(svgText(width-2, yy, age === null ? '--' : fmt(age), '#fff', 'end'));
+  }));
+  return parts.join('');
+}
+
+function render() {
+  const timeline = byId('timeline');
+  timeline.innerHTML = timelineSvg(timeline.clientWidth, state);
+  byId('clock').textContent = `${fmt(state.nowMs)} ms`;
+  byId('delay-value').textContent = `${fmt(state.delayMs)} ms`;
+  byId('seek').value = state.nowMs;
+}
+
+function configure() {
+  byId('schedule-note').textContent = views[state.schedule];
+  byId('seek').max = timingOnlyEnd;
+  render();
+}
+
+function play(playing) {
+  state = {...state, playing};
+  lastFrame = undefined;
+  if (frameId !== undefined) cancelAnimationFrame(frameId);
+  byId('play-label').textContent = playing ? 'Pause' : 'Play';
+  byId('play-icon').setAttribute('d', playing ? 'M3 2h4v12H3zM9 2h4v12H9z' : 'M4 2l10 6-10 6z');
+  if (playing) {
+    if (state.nowMs >= timingOnlyEnd) state.nowMs = 0;
+    frameId = requestAnimationFrame(animate);
+  }
+}
+
+function animate(timestamp) {
+  if (!state.playing) return;
+  if (lastFrame !== undefined && timestamp - lastFrame < 30) {
+    frameId = requestAnimationFrame(animate);
+    return;
+  }
+  if (lastFrame !== undefined) state.nowMs = Math.min(timingOnlyEnd, state.nowMs + (timestamp - lastFrame)*playbackMsPerSecond/1000);
+  lastFrame = timestamp;
+  render();
+  if (state.nowMs < timingOnlyEnd) frameId = requestAnimationFrame(animate);
+  else play(false);
+}
+
+function change(options) {
+  play(false);
+  state = {...state, ...options};
+  configure();
+}
+
+function mount() {
+  const delay = byId('delay'), seek = byId('seek');
+  delay.min = 0; delay.max = config.maxDelayMs; delay.step = config.stepMs; delay.value = state.delayMs;
+  seek.step = config.stepMs;
+  delay.addEventListener('input', () => change({delayMs: Number(delay.value)}));
+  document.querySelectorAll('input[name="schedule"]').forEach(input =>
+    input.addEventListener('change', () => change({schedule: input.value})));
+  byId('play').addEventListener('click', () => play(!state.playing));
+  byId('step').addEventListener('click', () => {
+    play(false);
+    state.nowMs = state.nowMs >= timingOnlyEnd ? 0 : Math.min(timingOnlyEnd, (Math.floor(state.nowMs / config.stepMs) + 1) * config.stepMs);
+    render();
+  });
+  seek.addEventListener('input', () => { play(false); state.nowMs = Number(seek.value); render(); });
+  new ResizeObserver(render).observe(document.querySelector('.panels'));
+  change({});
+}
+
+mount();
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 335" role="img" aria-labelledby="title">
+<title id="title">Calculated command age for a staggered schedule</title>
+<rect width="860" height="335" fill="#fff"/>
+<g font-family="sans-serif" font-size="14" fill="#233142">
+<text x="22" y="30" font-size="20">Firmware timing | staggered schedule</text>
+<text x="22" y="53">Calculated example: 4 ms extra transport; held age at the playhead</text>
+<path d="M150 70v205" stroke="#dde3e9"/>
+<text x="150" y="297" text-anchor="middle">0</text>
+<path d="M215 70v205" stroke="#dde3e9"/>
+<text x="215" y="297" text-anchor="middle">1</text>
+<path d="M280 70v205" stroke="#dde3e9"/>
+<text x="280" y="297" text-anchor="middle">2</text>
+<path d="M345 70v205" stroke="#dde3e9"/>
+<text x="345" y="297" text-anchor="middle">3</text>
+<path d="M410 70v205" stroke="#dde3e9"/>
+<text x="410" y="297" text-anchor="middle">4</text>
+<path d="M475 70v205" stroke="#dde3e9"/>
+<text x="475" y="297" text-anchor="middle">5</text>
+<path d="M540 70v205" stroke="#dde3e9"/>
+<text x="540" y="297" text-anchor="middle">6</text>
+<path d="M605 70v205" stroke="#dde3e9"/>
+<text x="605" y="297" text-anchor="middle">7</text>
+<path d="M670 70v205" stroke="#dde3e9"/>
+<text x="670" y="297" text-anchor="middle">8</text>
+<path d="M735 70v205" stroke="#dde3e9"/>
+<text x="735" y="297" text-anchor="middle">9</text>
+<text x="443" y="319" text-anchor="middle">Time (ms)</text>
+<path d="M702.5 70v205" stroke="#233142" stroke-dasharray="4 3"/>
+<text x="22" y="97">Left Re</text>
+<text x="752" y="97">5.5 ms</text>
+<path d="M345 92H605" stroke="#17639a" stroke-width="3"/>
+<circle cx="345" cy="92" r="4" fill="white" stroke="#17639a"/>
+<rect x="343" y="90" width="4" height="4" fill="#17639a"/>
+<circle cx="605" cy="92" r="4" fill="#17639a"/>
+<text x="22" y="131">Left Fr</text>
+<text x="752" y="131">5.5 ms</text>
+<path d="M345 126H670" stroke="#17639a" stroke-width="3"/>
+<circle cx="345" cy="126" r="4" fill="white" stroke="#17639a"/>
+<rect x="408" y="124" width="4" height="4" fill="#17639a"/>
+<circle cx="670" cy="126" r="4" fill="#17639a"/>
+<text x="22" y="165">Left Wh</text>
+<text x="752" y="165">8.5 ms</text>
+<path d="M150 160H540" stroke="#17639a" stroke-width="3"/>
+<circle cx="150" cy="160" r="4" fill="white" stroke="#17639a"/>
+<rect x="278" y="158" width="4" height="4" fill="#17639a"/>
+<circle cx="540" cy="160" r="4" fill="#17639a"/>
+<text x="22" y="199">Right Re</text>
+<text x="752" y="199">4 ms</text>
+<path d="M442.5 194H702.5" stroke="#a54d0c" stroke-width="3"/>
+<circle cx="442.5" cy="194" r="4" fill="white" stroke="#a54d0c"/>
+<rect x="440.5" y="192" width="4" height="4" fill="#a54d0c"/>
+<circle cx="702.5" cy="194" r="4" fill="#a54d0c"/>
+<text x="22" y="233">Right Fr</text>
+<text x="752" y="233">7 ms</text>
+<path d="M247.5 228H572.5" stroke="#a54d0c" stroke-width="3"/>
+<circle cx="247.5" cy="228" r="4" fill="white" stroke="#a54d0c"/>
+<rect x="310.5" y="226" width="4" height="4" fill="#a54d0c"/>
+<circle cx="572.5" cy="228" r="4" fill="#a54d0c"/>
+<text x="22" y="267">Right Wh</text>
+<text x="752" y="267">7 ms</text>
+<path d="M247.5 262H637.5" stroke="#a54d0c" stroke-width="3"/>
+<circle cx="247.5" cy="262" r="4" fill="white" stroke="#a54d0c"/>
+<rect x="375.5" y="260" width="4" height="4" fill="#a54d0c"/>
+<circle cx="637.5" cy="262" r="4" fill="#a54d0c"/>
+</g></svg>
